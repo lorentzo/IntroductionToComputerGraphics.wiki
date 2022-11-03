@@ -4,6 +4,8 @@ ADOBE: https://www.adobe.com/
 
 AutoDESK: https://www.autodesk.com/
 
+Pixar: https://www.pixar.com/
+
 Unity.
 
 Unreal.
