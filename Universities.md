@@ -17,6 +17,7 @@ Universities:
 * Chicago: https://cs.uchicago.edu/research/visual-computing/
 * Berkeley: http://graphics.berkeley.edu/
 * Carnegie Mellon: http://graphics.cs.cmu.edu/?page_id=16
+* AAchen: https://www.graphics.rwth-aachen.de/courses/
 
 Courses:
 * Utah, Introduction to Computer Graphics: https://graphics.cs.utah.edu/courses/cs4600/fall2022/
