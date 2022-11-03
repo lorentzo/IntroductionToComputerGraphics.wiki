@@ -2,4 +2,4 @@
 
 * Books: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Books
 
-* Industry: 
+* Industry: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Industry
