@@ -25,7 +25,6 @@ Courses:
 * Stanford, Introduction to Computer Graphics and Imaging: http://web.stanford.edu/class/cs148/lectures.html
 * Berkeley, Computer Graphics and Imaging: https://cs184.eecs.berkeley.edu/sp22
 * MIT, Computer Graphics: https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/lecture-notes/
-* ETH, Computer Graphics: https://cgl.ethz.ch/teaching/cg17/notes.php (not open!?)
 * Dartmouth, Computer Graphics: http://vcl.cs.dartmouth.edu/coursecatalog/2015/2/20/cosc-77-computer-graphics
 * KAIST, Computer Graphics: http://vclab.kaist.ac.kr/cs380/index.html
 * Carnegie Mellon: http://15462.courses.cs.cmu.edu/fall2022/
