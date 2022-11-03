@@ -5,5 +5,5 @@
 * Mitsuba
 * appleseed
 * threejs
-
+* https://kkhomyakov3d.github.io/posts/open-source-real-time-engines-and-libs/
 
