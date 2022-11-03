@@ -18,6 +18,7 @@ Universities:
 * Berkeley: http://graphics.berkeley.edu/
 * Carnegie Mellon: http://graphics.cs.cmu.edu/?page_id=16
 * AAchen: https://www.graphics.rwth-aachen.de/courses/
+* Cornell: https://www.cs.cornell.edu/research/graphics
 
 Courses:
 * Utah, Introduction to Computer Graphics: https://graphics.cs.utah.edu/courses/cs4600/fall2022/
@@ -28,6 +29,7 @@ Courses:
 * Dartmouth, Computer Graphics: http://vcl.cs.dartmouth.edu/coursecatalog/2015/2/20/cosc-77-computer-graphics
 * KAIST, Computer Graphics: http://vclab.kaist.ac.kr/cs380/index.html
 * Carnegie Mellon: http://15462.courses.cs.cmu.edu/fall2022/
+* Cornell: https://cornellcswiki.gitlab.io/classes/CS4620.html
 
 Courses (MSc-level):
 * TU Wien course on ray tracing and global illumination: https://users.cg.tuwien.ac.at/zsolnai/gfx/rendering-course/ (MSc-level)
