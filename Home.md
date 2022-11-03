@@ -1,1 +1,3 @@
 * Universities: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Universities
+
+* Books: 
