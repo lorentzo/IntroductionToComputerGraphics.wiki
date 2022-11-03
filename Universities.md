@@ -8,12 +8,22 @@ Universities:
 * Stanford: https://graphics.stanford.edu/ (old pages!?)
 * Berkeley: http://graphics.berkeley.edu/
 * MIT: https://ocw.mit.edu/
+* ETH: https://cgl.ethz.ch/teaching/cg17/home.php
+* Dartmouth: http://vcl.cs.dartmouth.edu/classes
+* KAIST: http://vclab.kaist.ac.kr/index.html
+* EPFL: http://rgl.epfl.ch/courses
+* YALE: https://graphics.cs.yale.edu/
+* Bern: http://cgg.unibe.ch/courses/
+* Chicago: https://cs.uchicago.edu/research/visual-computing/
 
 Courses:
 * Utah, Introduction to Computer Graphics: https://graphics.cs.utah.edu/courses/cs4600/fall2022/
 * Stanford, Introduction to Computer Graphics and Imaging: http://web.stanford.edu/class/cs148/lectures.html
 * Berkeley, Computer Graphics and Imaging: https://cs184.eecs.berkeley.edu/sp22
-* MIT Computer Graphics: https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/lecture-notes/
+* MIT, Computer Graphics: https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/lecture-notes/
+* ETH, Computer Graphics: https://cgl.ethz.ch/teaching/cg17/notes.php (not open!?)
+* Dartmouth, Computer Graphics: http://vcl.cs.dartmouth.edu/coursecatalog/2015/2/20/cosc-77-computer-graphics
+* KAIST, Computer Graphics: http://vclab.kaist.ac.kr/cs380/index.html
 
 Courses (MSc-level):
 * TU Wien course on ray tracing and global illumination: https://users.cg.tuwien.ac.at/zsolnai/gfx/rendering-course/ (MSc-level)
