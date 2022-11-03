@@ -15,6 +15,8 @@ Universities:
 * YALE: https://graphics.cs.yale.edu/
 * Bern: http://cgg.unibe.ch/courses/
 * Chicago: https://cs.uchicago.edu/research/visual-computing/
+* Berkeley: http://graphics.berkeley.edu/
+* Carnegie Mellon: http://graphics.cs.cmu.edu/?page_id=16
 
 Courses:
 * Utah, Introduction to Computer Graphics: https://graphics.cs.utah.edu/courses/cs4600/fall2022/
@@ -24,6 +26,7 @@ Courses:
 * ETH, Computer Graphics: https://cgl.ethz.ch/teaching/cg17/notes.php (not open!?)
 * Dartmouth, Computer Graphics: http://vcl.cs.dartmouth.edu/coursecatalog/2015/2/20/cosc-77-computer-graphics
 * KAIST, Computer Graphics: http://vclab.kaist.ac.kr/cs380/index.html
+* Carnegie Mellon: http://15462.courses.cs.cmu.edu/fall2022/
 
 Courses (MSc-level):
 * TU Wien course on ray tracing and global illumination: https://users.cg.tuwien.ac.at/zsolnai/gfx/rendering-course/ (MSc-level)
