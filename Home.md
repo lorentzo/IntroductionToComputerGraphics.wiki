@@ -1,1 +1,1 @@
-Welcome to the IntroductionToComputerGraphics wiki!
+* Universities: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Universities
