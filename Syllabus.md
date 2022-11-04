@@ -31,5 +31,10 @@
 * Once we have a 3D scene, we can render it!
   * analogy with taking photograph from a real world
   * Creating image based on what virtual camera sees and interaction of 3D objects and light in a 3D scene
+  * Rendering methods
+    * rasterization
+    * ray-tracing
 * Animation topics
+  * Introducing time component
 * Interaction topics
+  * Introducing user-input component
