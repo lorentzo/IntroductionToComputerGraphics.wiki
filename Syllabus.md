@@ -1,6 +1,7 @@
 * Motivation
   * applications: game, film, science, engineering, art, etc.
-  * Note: this course is not about art, design, game-development, film, visualization in engineering and science domains but it is prerequisite for those once you decide where you see your self. This is important to note since computer graphics is a tool to create beautiful imagery that we have seen, but tool is not enough to create those images! 
+  * Note: this course is not about art, design, game-development, film, visualization in engineering and science domains but it is prerequisite for those once you decide where you see your self. This is important to note since computer graphics is a tool to create beautiful imagery that we have seen, but tool is not enough to create those images! Therefore, if you are interested in applying graphics to specific domain area (game, film, sci-vis, etc.) I encourage you to find time for learning that area as well! 
+  * Course project will be the opportunity for you to apply computer graphics to domains you find interesting
 * Intuition
   * Taking a photograph from a real world
 * Computer graphics: generate images using computer
