@@ -15,6 +15,7 @@
 * Creating 3D scene
   * Elements of a 3D scene: objects, light, camera
   * Properties of elements of 3D scene can also vary by time or user interaction!
+* Elements in 3D scene have transform.
 * Objects in 3D scene have:
   * geometry (shape)
   * material (Book: Digital modeling of material appearance)
@@ -26,6 +27,8 @@
     * VFX (particles)
   * simulation: algorithm which simulates certain phenomena (e.g., fluid simulation -> river stream or clouds formation)
   * real-world capturing: photogrammetry, CT, point-clouds
+    * https://alicevision.org/
+    * https://www.matthewtancik.com/nerf
 * how are lights created/simulated?
   * physical lights
   * non-physical lights
