@@ -33,7 +33,7 @@
   * pinhole camera
   * lens camera
 * Once we have a 3D scene, we can render it!
-  * analogy with taking photograph from a real world
+  * analogy with taking photograph from a real world; how images are created
   * Creating image based on what virtual camera sees and interaction of 3D objects and light in a 3D scene
   * Rendering methods
     * rasterization
