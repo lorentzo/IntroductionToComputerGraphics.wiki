@@ -15,7 +15,7 @@
 * Creating 3D scene
   * Elements of a 3D scene: objects, light, camera
   * Properties of elements of 3D scene can also vary by time or user interaction!
-* Elements in 3D scene have transform.
+* Elements in 3D scene have transforms.
 * Objects in 3D scene have:
   * geometry (shape)
   * material (Book: Digital modeling of material appearance)
