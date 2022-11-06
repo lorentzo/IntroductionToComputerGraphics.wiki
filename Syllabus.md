@@ -44,7 +44,7 @@
 ## Rendering of 3D scene
   * Analogy: taking photograph from a real world; interaction of objects and light
   * Rendering methods: real-time/interactive vs offline. Global illumination.
-  * Rasterization
+  * Rasterization -> https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
   * Ray-tracing
 ## Animation topics
   * Introducing time component
