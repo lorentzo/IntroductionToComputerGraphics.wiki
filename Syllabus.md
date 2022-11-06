@@ -43,7 +43,7 @@
 ## Light in 3D scene
 * sources of light
 * light modeling: physical lights vs non-physical lights
-## How are cameras created/simulated?
+## Camera in 3D scene
   * pinhole camera
   * lens camera
 ## Rendering of 3D scene
