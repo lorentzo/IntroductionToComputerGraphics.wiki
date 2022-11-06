@@ -1,6 +1,8 @@
 ### Why we need transforms?
 * Basic tool for manipulating geometry.
 * To position, reshape and animate objects, lights and cameras.
+  * example1: modeling - https://www.youtube.com/watch?v=Hf2esGA7vCc
+  * example2: animation - https://www.youtube.com/watch?v=CBJp82tlR3M
 * Making sure that calculations are performed in same coordinate system.
   * e.g., light-surface calculations in shading step of rendering.
 * Projecting objects onto a plane.
