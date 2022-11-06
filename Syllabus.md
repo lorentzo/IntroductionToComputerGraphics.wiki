@@ -9,8 +9,8 @@
   * Course project will be the opportunity for you to apply computer graphics to domains you find interesting
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
-## Components for image generation
-* Raster images: array of pixels
+## Components of computer image generation
+* Computers are discrete and produce raster images: array of pixels - quantization and approximation
 * 3D scene
 * Rendering
 ## Minimal working example: creation of 3D scene and rendering
