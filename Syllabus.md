@@ -20,7 +20,7 @@
 ## Objects in 3D scene have:
   * geometry (shape)
   * material (Book: Digital modeling of material appearance)
-## Where do objects of 3D scene come from?
+## How to create objects for a 3D scene?
   * modeling: manual modeling using DCC tools, procedural modeling, hybrid of manual and procedural modeling
     * hard-surface modeling: rigid bodies such as cars, buildings, etc.
     * organic-surface modeling: soft-bodies such as vegetation
