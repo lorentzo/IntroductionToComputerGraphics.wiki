@@ -19,7 +19,7 @@
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 ## Objects in 3D scene have:
   * geometry (shape): https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry
-  * material (substance) (Book: Digital modeling of material appearance) & [ADOBE PBR materials guide](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)
+  * material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)
 ## How to create objects for a 3D scene?
   * modeling: manual modeling using DCC tools, procedural modeling, hybrid of manual and procedural modeling
     * hard-surface modeling: rigid bodies such as cars, buildings, etc.
