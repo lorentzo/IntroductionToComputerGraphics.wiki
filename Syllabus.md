@@ -5,7 +5,7 @@
     * science visualization: https://www.youtube.com/watch?v=adhTmwYwOiA
     * engineering: 
     * art: https://refikanadol.com/
-* Note: this course is not about art, design, game-development, film, visualization in engineering and science domains but it gives foundations for making those with right domain knowledge. This is important to note since computer graphics is a tool to create beautiful imagery that we have seen, but tool is not enough to create those images! Therefore, if you are interested in applying graphics to specific domain area (game, film, sci-vis, etc.) I encourage you to find time for learning that area as well! 
+* Note: this course is not about art, design, game-development, film, visualization in engineering and science domains but it gives foundations for making those with right domain knowledge. Computer graphics is a tool to create beautiful imagery but tool alone is not enough to create those images! Therefore, if you are interested in applying graphics to specific domain area (game, film, sci-vis, etc.) I encourage you to obtain domain knowledge as well! 
   * Course project will be the opportunity for you to apply computer graphics to domains you find interesting
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
