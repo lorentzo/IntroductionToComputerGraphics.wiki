@@ -10,6 +10,7 @@
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
 ## Components of computer image generation
+* https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
 * 3D scene
 * Rendering
