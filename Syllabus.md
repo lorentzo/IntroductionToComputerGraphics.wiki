@@ -36,12 +36,11 @@
 ## how are cameras created/simulated?
   * pinhole camera
   * lens camera
-## Once we have a 3D scene, we can render it!
-  * analogy with taking photograph from a real world; how images are created
-  * Creating image based on what virtual camera sees and interaction of 3D objects and light in a 3D scene
-  * Rendering methods
-    * rasterization
-    * ray-tracing
+## Rendering of 3D scene
+  * Analogy: taking photograph from a real world; interaction of objects and light
+  * Rendering methods: real-time/interactive vs offline. Global illumination.
+  * Rasterization
+  * Ray-tracing
 ## Animation topics
   * Introducing time component
 ## Interaction topics
