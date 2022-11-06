@@ -9,6 +9,9 @@
   * Course project will be the opportunity for you to apply computer graphics to domains you find interesting
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
+## Components for image generation
+* 3D scene
+* Rendering
 ## Minimal working example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
