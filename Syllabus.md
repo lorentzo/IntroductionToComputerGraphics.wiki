@@ -1,4 +1,5 @@
-## Motivation: Computer Graphics is about generating images with computer
+## Motivation: 
+* Computer Graphics is about generating images with computer
   * applications: 
     * games: array of images generated based on user input
     * film/animation: array of images for given timeline
