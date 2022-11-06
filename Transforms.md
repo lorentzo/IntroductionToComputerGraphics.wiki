@@ -4,6 +4,12 @@
 * Making sure that calculations are performed in same coordinate system.
   * e.g., light-surface calculations in shading step of rendering.
 * Projecting objects onto a plane.
+* They are everywhere in Computer Graphics software:
+  * Godot: https://docs.godotengine.org/en/stable/classes/class_transform.html
+  * Unity: https://docs.unity3d.com/ScriptReference/Transform.html
+  * Unreal: https://docs.unrealengine.com/4.27/en-US/BlueprintAPI/Math/Transform/
+  * Blender: https://docs.blender.org/manual/en/latest/scene_layout/object/properties/transforms.html
+  * GLM: https://github.com/g-truc/glm
 
 ### What transforms do?
 * **Transform** is operation that takes points, vectors or colors and converts them in some way.
@@ -16,3 +22,16 @@
 
 
 ### Basic transforms
+
+#### Translation
+* Change point location from one to another
+* properties, inverse
+* rigid-body transform: preserve distance between points and headedness
+
+#### Rotation
+* rotates vector/point by given angle around given axis passing through origin: 3 matrices: rotation of theta degrees around x, y, or z axis can be used for rotation around arbitrary axis
+* Pivot point is required for determining rotation: object is first translated so that pivot point in the center and then rotation is performed after which object is again transformed so that pivot point is in the same position as before.
+* rigid-body transform: preserve distance between points and headedness
+* useful for positioning and orienting objects: e.g., orientation matrix - rotation matrix associated with camera view or object that defines its orientation in space: directions for up and forward are needed to define this matrix.
+
+#### Scaling
