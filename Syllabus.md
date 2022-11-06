@@ -12,15 +12,12 @@
 ## Components of computer image generation
 * https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
-* 3D scene
+* 3D scene: cameras, lights, objects
 * Rendering
 ## Minimal working example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
-## Creating 3D scene
-  * Elements of a 3D scene: objects, light, camera
-  * Properties of elements of 3D scene can also vary by time or user interaction!
-## Elements in 3D scene have transforms: 
+## Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 ## Objects in 3D scene have:
   * geometry (shape): https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry
