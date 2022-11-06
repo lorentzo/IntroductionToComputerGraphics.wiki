@@ -30,9 +30,9 @@
   * real-world capturing: photogrammetry, CT, point-clouds
     * https://alicevision.org/
     * https://www.matthewtancik.com/nerf
-## how are lights created/simulated?
-  * physical lights
-  * non-physical lights
+## Light in 3D scene
+* sources of light
+* light modeling: physical lights vs non-physical lights
 ## how are cameras created/simulated?
   * pinhole camera
   * lens camera
