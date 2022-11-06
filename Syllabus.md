@@ -1,4 +1,4 @@
-* Motivation: Computer Graphics is about generating images with computer
+## Motivation: Computer Graphics is about generating images with computer
   * applications: 
     * games: array of images generated based on user input
     * film/animation: array of images for given timeline
@@ -9,17 +9,18 @@
   * Course project will be the opportunity for you to apply computer graphics to domains you find interesting
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
-* Generating images using computer - Minimal working example: creation of 3D scene and rendering
+## Generating images using computer - Minimal working example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
-* Creating 3D scene
+## Creating 3D scene
   * Elements of a 3D scene: objects, light, camera
   * Properties of elements of 3D scene can also vary by time or user interaction!
-* Elements in 3D scene have transforms: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
-* Objects in 3D scene have:
+## Elements in 3D scene have transforms: 
+* https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
+## Objects in 3D scene have:
   * geometry (shape)
   * material (Book: Digital modeling of material appearance)
-* Where do objects of 3D scene come from?
+## Where do objects of 3D scene come from?
   * modeling: manual modeling using DCC tools, procedural modeling, hybrid of manual and procedural modeling
     * hard-surface modeling: rigid bodies such as cars, buildings, etc.
     * organic-surface modeling: soft-bodies such as vegetation
@@ -29,19 +30,19 @@
   * real-world capturing: photogrammetry, CT, point-clouds
     * https://alicevision.org/
     * https://www.matthewtancik.com/nerf
-* how are lights created/simulated?
+## how are lights created/simulated?
   * physical lights
   * non-physical lights
-* how are cameras created/simulated?
+## how are cameras created/simulated?
   * pinhole camera
   * lens camera
-* Once we have a 3D scene, we can render it!
+## Once we have a 3D scene, we can render it!
   * analogy with taking photograph from a real world; how images are created
   * Creating image based on what virtual camera sees and interaction of 3D objects and light in a 3D scene
   * Rendering methods
     * rasterization
     * ray-tracing
-* Animation topics
+## Animation topics
   * Introducing time component
-* Interaction topics
+## Interaction topics
   * Introducing user-input component
