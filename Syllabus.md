@@ -12,8 +12,15 @@
 ## Components of computer image generation
 * https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
-* 3D scene: cameras, lights, objects
+* 3D scene: 
+  * cameras, 
+  * lights, 
+  * objects
 * Rendering
+  * perspective projection
+  * visibility
+  * light transport
+  * shading
 ## Minimal working example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
