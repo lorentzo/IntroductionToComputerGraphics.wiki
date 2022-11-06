@@ -10,6 +10,7 @@
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
 ## Components for image generation
+* Raster images: array of pixels
 * 3D scene
 * Rendering
 ## Minimal working example: creation of 3D scene and rendering
