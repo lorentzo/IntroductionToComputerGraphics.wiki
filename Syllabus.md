@@ -60,6 +60,10 @@
   * Rendering methods: real-time/interactive vs offline. Global illumination.
   * Rasterization -> https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
   * Ray-tracing
+## Post-processing
+* Operations made on rendered image:
+  * tone mapping
+  * image-processing
 ## Animation topics
   * Introducing time component
 ## Interaction topics
