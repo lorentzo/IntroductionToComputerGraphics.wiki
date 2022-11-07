@@ -16,7 +16,7 @@
 * 3D scene: elements that make up virtual environment
   * cameras, simple camera model: pinhole
   * lights, simple light model: point light
-  * objects, simple surface geometry: triangulated mesh
+  * objects, simple surface geometry: triangulated mesh and simple material: diffuse
 * Rendering: calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
   * perspective projection
   * visibility
