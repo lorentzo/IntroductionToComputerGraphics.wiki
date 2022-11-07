@@ -26,6 +26,8 @@
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
 ## Surface geometry
+* polygonal techniques: RTR ch 16
+* sources of 3D data
 * triangles
 * geometry (shape): https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry
   /courses/the-pbr-guide-part-1)
