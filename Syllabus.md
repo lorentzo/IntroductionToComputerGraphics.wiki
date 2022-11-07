@@ -25,6 +25,18 @@
 * Minimal image generation example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
+## Raster Images
+* color
+* pixels
+## Rendering methods
+* Analogy: taking photograph from a real world; interaction of objects and light
+* Rendering methods: real-time/interactive vs offline. Global illumination.
+## Rendering: ray-tracing
+  * perspective
+  * visibility
+  * shading
+## Rendering: rasterization
+* Graphics pipeline: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
 ## Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 ## Objects in 3D scene have:
@@ -46,11 +58,6 @@
 ## Camera in 3D scene
   * pinhole camera
   * lens camera
-## Rendering of 3D scene
-  * Analogy: taking photograph from a real world; interaction of objects and light
-  * Rendering methods: real-time/interactive vs offline. Global illumination.
-  * Rasterization -> https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
-  * Ray-tracing
 ## Post-processing
 * Operations made on rendered image:
   * tone mapping
