@@ -34,6 +34,7 @@
 ## Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 ## Raster Images
+* image formation: sampling and reconstruction
 * color
 * pixels
 ## Rendering
