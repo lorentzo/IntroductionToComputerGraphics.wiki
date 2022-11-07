@@ -25,6 +25,12 @@
 * Minimal image generation example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
+## Surface geometry
+* triangles
+* geometry (shape): https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry
+  /courses/the-pbr-guide-part-1)
+## Transforms: 
+* https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 ## Raster Images
 * color
 * pixels
@@ -38,11 +44,10 @@
   * shading
 ## Rendering: rasterization
 * Graphics pipeline: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
-## Transforms: 
-* https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
-## Objects in 3D scene have:
-  * geometry (shape): https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry
-  * material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)
+## Materials
+* material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
+## Shading
+* light-matter interaction
 ## How to create objects for a 3D scene?
   * modeling: manual modeling using DCC tools, procedural modeling, hybrid of manual and procedural modeling
     * hard-surface modeling: rigid bodies such as cars, buildings, etc.
