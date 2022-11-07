@@ -16,7 +16,9 @@
 * 3D scene: elements that make up virtual environment
   * cameras, simple camera model: pinhole
   * lights, simple light model: point light
-  * objects, simple surface geometry: triangulated mesh and simple material: diffuse
+  * objects 
+    * geometry representation: triangulated mesh. Why triangles? Good discussion: https://www.youtube.com/watch?v=CoGo_3C7xR0&t=11703s&ab_channel=High-PerformanceGraphics
+    * simple material: diffuse
 * Rendering: calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
   * perspective projection
   * visibility
