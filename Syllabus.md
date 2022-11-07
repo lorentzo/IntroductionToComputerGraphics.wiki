@@ -28,8 +28,9 @@
 ## Raster Images
 * color
 * pixels
-## Rendering methods
+## Rendering
 * Analogy: taking photograph from a real world; interaction of objects and light
+* Rendering equation
 * Rendering methods: real-time/interactive vs offline. Global illumination.
 ## Rendering: ray-tracing
   * perspective
