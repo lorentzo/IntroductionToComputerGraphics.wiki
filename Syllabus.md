@@ -22,7 +22,7 @@
   * visibility
   * light transport
   * shading
-## Minimal image generation example: creation of 3D scene and rendering
+* Minimal image generation example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
 ## Transforms: 
