@@ -55,6 +55,8 @@
 * light modeling: physical lights vs non-physical lights
 ## Materials
 * material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
+* Reflection models 
+* Textures
 ## Shading
 * light-matter interaction
 ## Rendering
