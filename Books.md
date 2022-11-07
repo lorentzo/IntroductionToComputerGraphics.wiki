@@ -9,4 +9,6 @@ Recommended books:
 * Fundamentals of Computer Graphics
 
 Advanced books:
+* https://www.pbr-book.org/3ed-2018/Introduction/How_to_Proceed_through_This_Book
+* 
 * https://www.lehmanns.de/shop/mathematik-informatik/7418871-9781568813073-advanced-global-illumination
