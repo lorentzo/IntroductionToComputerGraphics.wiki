@@ -17,7 +17,7 @@
   * cameras 
   * lights
   * objects
-* Rendering: light-matter interaction and image creation
+* Rendering: calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
   * perspective projection
   * visibility
   * light transport
