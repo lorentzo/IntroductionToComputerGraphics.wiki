@@ -14,9 +14,9 @@
 * https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
 * 3D scene: elements that make up virtual environment
-  * cameras 
-  * lights
-  * objects
+  * cameras, simple camera model: pinhole
+  * lights, simple light model: point light
+  * objects, simple surface geometry: triangulated mesh
 * Rendering: calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
   * perspective projection
   * visibility
