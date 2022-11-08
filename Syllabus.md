@@ -86,6 +86,12 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curve
   * Billboarding
   * Particles
   * Points
+## Physics
+* collision detection
+* fluid simulation
+* rigid body simulation
+* cloth simulation
+* hair simulation
 ## Animation topics
   * Introducing time component
 ## Interaction topics
