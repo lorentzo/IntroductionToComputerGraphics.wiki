@@ -63,19 +63,21 @@
 
 ## 4 Foundations of rendering
 
+* Analogy: taking photograph from a real world; interaction of objects and light
 * Rendering approaches
 * rendering equation
 
 ### Raytracing
 * Ray generation
 * Intersection
-* Shading
+* Shading; light-matter interaction (BRDF) 
 * Simple Light transport
 
 ### Graphics pipeline
 * pipeline stages
+* https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
 
-## Images and post-processing
+## 3 Images and post-processing
 * vector vs raster images
 * image formation: sampling and reconstruction
 * color; LDR; HDR
@@ -83,33 +85,11 @@
 * basics of postprocessing
   * tonemapping
 
-## Camera in 3D scene
-  * pinhole camera
-  * lens camera
-## Light in 3D scene
-* sources of light
-* light modeling: physical lights vs non-physical lights
-## Materials
-* material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
-* Reflection models 
-* Textures
-## Shading
-* light-matter interaction
-## Rendering
-* Analogy: taking photograph from a real world; interaction of objects and light
-* Rendering equation
-* Rendering methods: real-time/interactive vs offline. Global illumination.
-## Rendering: ray-tracing
-  * perspective
-  * visibility
-  * shading
-## Rendering: rasterization
-* Graphics pipeline: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
-## Post-processing
-* Operations made on rendered image:
-  * tone mapping
-  * image-processing
-## Beyond polygons: Alternative representations of geometry
+## 4 More on 3D scene modeling
+
+### More on objects in 3D scene
+* Other sources of 3D models
+* alternative geometry representations
   * SDFs
   * Voxels
   * Skybox
@@ -117,19 +97,53 @@
   * Billboarding
   * Particles
   * Points
-## Volumetric rendering
-* light scattering
-* sky rendering
-* translucent surfaces
-* sub-surface scattering
-## Physics
+* surface material modeling
+  * BSDFs, Texture
+  * material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
+
+### More on light modeling
+* physical and non-physical lights
+* emissive surfaces
+* sun and sky
+
+### More on camera modeling
+* lenses
+
+### Physics  
 * Kinematics
 * collision detection
 * fluid simulation
 * rigid body simulation
 * cloth simulation
 * hair simulation
-## Animation topics
+
+### Animation
   * Introducing time component
-## Interaction topics
+
+### Interaction
   * Introducing user-input component
+
+## 5 More on Rendering
+
+* Rendering methods: real-time/interactive vs offline. Global illumination.
+* Advanced ray tracing:
+  * path-tracing
+  * metropolis
+* Global illumination methods:
+  * radiosity
+  * photon mapping
+* NPR
+* Volumetric rendering
+ * light scattering
+ * sky rendering
+ * translucent surfaces
+ * sub-surface scattering
+
+## 5 More on Raster images and Post-processing
+* Operations made on rendered image:
+  * image-processing
+
+  
+
+
+
