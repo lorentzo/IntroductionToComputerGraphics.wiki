@@ -45,3 +45,6 @@ Such alternative geometric description are curves and curved surfaces:
 
 ### B-spline surfaces 
 * NURBS
+
+## Literature
+* Real-Time Rendering Book, Ch 17
