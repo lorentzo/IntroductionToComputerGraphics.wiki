@@ -64,12 +64,10 @@
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 
 ## 4 Foundations of rendering
-
 * Motivate with applications
-
 * Analogy: taking photograph from a real world; interaction of objects and light
-* Rendering approaches
 * rendering equation
+* Rendering approaches
 
 ### Foundations of Raytracing
 Image generation using raytracing: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Raytracing
