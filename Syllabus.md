@@ -19,8 +19,9 @@
   * lights; simple light model: point light
   * models/objects: triangulated mesh with simple material
  
-### Rendering: 
-  * calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
+### Rendering:
+  * process of producing an image from the description of a 3D scene 
+  * calculating color of pixels in raster image based on light-matter interaction of visible objects in the scene
   * perspective projection
   * visibility
   * light transport
