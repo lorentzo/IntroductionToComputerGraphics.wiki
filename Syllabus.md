@@ -46,7 +46,7 @@
 ## Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 ## Curves and curved surfaces
-* 
+https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
 ## Raster Images
 * image formation: sampling and reconstruction
 * color
