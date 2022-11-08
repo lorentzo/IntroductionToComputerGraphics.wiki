@@ -1,5 +1,6 @@
 ### Triangulated mesh
 * Triangle as rendering primitive (but not necessary modeling primitive)
+  * Why triangles? Good discussion: https://www.youtube.com/watch?v=CoGo_3C7xR0&t=11703s&ab_channel=High-PerformanceGraphics
 * geometry (shape): https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry
   /courses/the-pbr-guide-part-1)
 
