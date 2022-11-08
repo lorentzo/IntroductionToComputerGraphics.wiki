@@ -86,6 +86,11 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curve
   * Billboarding
   * Particles
   * Points
+## Volumetric rendering
+* light scattering
+* sky rendering
+* translucent surfaces
+* sub-surface scattering
 ## Physics
 * collision detection
 * fluid simulation
