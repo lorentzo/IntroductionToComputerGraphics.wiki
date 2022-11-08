@@ -1,4 +1,4 @@
-## Motivation: 
+## 1 Motivation: 
 * Computer Graphics is about generating images with computer
     * games: array of images generated based on user input
     * film/animation: array of images for given timeline
@@ -10,7 +10,7 @@
   * Course project will be the opportunity for you to apply computer graphics to domains you find interesting
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
-## Overview of computer image generation
+## 2 Overview of computer image generation
 
 ### 3D scene
   * Elements that make up virtual environment from which image is generated
@@ -38,17 +38,18 @@
 ### Literature:
 * https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
 
-## Foundations of 3D scene
+## 3 Foundations of 3D scene modeling
+
 * Motivate with applications
 
-### Model
+### Scene models
 * Foundation of geometry: 
   * triangular mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
   * Curves and curved surfaces - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
 * Foundation of material
   * Normals, textures
 
-### Lights
+### Light
 * Foundations of light: color and intensity
 * sources of light
 * fundamental light models: point, directional
@@ -60,11 +61,28 @@
 ### Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 
+## 4 Foundations of rendering
 
-## Raster Images
+* Rendering approaches
+* rendering equation
+
+### Raytracing
+* Ray generation
+* Intersection
+* Shading
+* Simple Light transport
+
+### Graphics pipeline
+* pipeline stages
+
+## Images and post-processing
+* vector vs raster images
 * image formation: sampling and reconstruction
-* color
+* color; LDR; HDR
 * pixels
+* basics of postprocessing
+  * tonemapping
+
 ## Camera in 3D scene
   * pinhole camera
   * lens camera
