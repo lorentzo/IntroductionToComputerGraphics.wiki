@@ -71,13 +71,8 @@
 * Rendering approaches
 * rendering equation
 
-### Raytracing
-* foundation for photo-realistic rendering
-* Raytracing is based on following path of a ray of light through a scene as it interacts with and bounces off objects in an environment
-* Ray generation
-* Intersection
-* Shading; light-matter interaction (BRDF) 
-* Simple Light transport
+### Foundations of Raytracing
+Image generation using raytracing: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Raytracing
 
 ### Graphics pipeline
 * pipeline stages
