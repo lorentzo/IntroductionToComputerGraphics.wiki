@@ -105,7 +105,7 @@
   * Particles
   * Points
 * surface material modeling
-  * BSDFs, Texture
+  * BSDFs, PBR Textures
   * material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
 
 ### More on light modeling
@@ -141,7 +141,7 @@
 * Global illumination methods:
   * radiosity
   * photon mapping
-* NPR
+* Photo-realistic rendering vs NPR
 * Volumetric rendering
  * light scattering
  * sky rendering
