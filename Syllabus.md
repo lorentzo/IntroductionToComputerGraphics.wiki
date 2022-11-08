@@ -28,7 +28,7 @@
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
 ## Introduction to geometry and mesh representations
-
+https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
 ## Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 ## Curves and curved surfaces
