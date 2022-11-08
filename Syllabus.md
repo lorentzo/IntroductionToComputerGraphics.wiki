@@ -11,22 +11,27 @@
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
 ## Overview of computer image generation
-* https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
-* Computers are discrete and produce raster images: array of pixels - quantization and approximation
-* 3D scene: elements that make up virtual environment
+
+### 3D scene: elements that make up virtual environment
   * cameras, simple camera model: pinhole
   * lights, simple light model: point light
-  * objects 
-    * geometry representation: triangulated mesh. Why triangles? Good discussion: https://www.youtube.com/watch?v=CoGo_3C7xR0&t=11703s&ab_channel=High-PerformanceGraphics
+  * objects: triangulated mesh. Why triangles? Good discussion: https://www.youtube.com/watch?v=CoGo_3C7xR0&t=11703s&ab_channel=High-PerformanceGraphics
     * simple material: diffuse
-* Rendering: calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
+### Rendering: calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
   * perspective projection
   * visibility
   * light transport
   * shading
-* Minimal image generation example: creation of 3D scene and rendering
+### Image
+* Computers are discrete and produce raster images: array of pixels - quantization and approximation
+
+### Minimal image generation example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
+
+### Literature:
+* https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
+
 ## Introduction to geometry and mesh representations
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
 ## Transforms: 
