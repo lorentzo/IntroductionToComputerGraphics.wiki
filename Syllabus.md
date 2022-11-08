@@ -77,6 +77,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curve
 * translucent surfaces
 * sub-surface scattering
 ## Physics
+* Kinematics
 * collision detection
 * fluid simulation
 * rigid body simulation
