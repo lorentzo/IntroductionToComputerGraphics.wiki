@@ -64,6 +64,8 @@
 
 ## 4 Foundations of rendering
 
+* Motivate with applications
+
 * Analogy: taking photograph from a real world; interaction of objects and light
 * Rendering approaches
 * rendering equation
@@ -79,6 +81,7 @@
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
 
 ## 5 Images and post-processing
+* Motivate with applications
 * vector vs raster images
 * image formation: sampling and reconstruction
 * color; LDR; HDR
@@ -87,6 +90,8 @@
   * tonemapping
 
 ## 6 More on 3D scene modeling
+
+* Motivate with applications
 
 ### More on objects in 3D scene
 * Other sources of 3D models
@@ -126,6 +131,8 @@
 
 ## 7 More on Rendering
 
+* Motivate with applications
+
 * Rendering methods: real-time/interactive vs offline. Global illumination.
 * Advanced ray tracing:
   * path-tracing
@@ -141,6 +148,7 @@
  * sub-surface scattering
 
 ## 8 More on Raster images and Post-processing
+* Motivate with applications
 * Operations made on rendered image:
   * image-processing
 
