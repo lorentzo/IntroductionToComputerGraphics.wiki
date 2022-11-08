@@ -43,7 +43,7 @@
 
 * Motivate with applications
 
-### Scene models
+### 3D models
 * Foundation of geometry: 
   * triangular mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
   * Curves and curved surfaces - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
