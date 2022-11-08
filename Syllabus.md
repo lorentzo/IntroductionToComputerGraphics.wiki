@@ -10,6 +10,7 @@
   * Course project will be the opportunity for you to apply computer graphics to domains you find interesting
 * Intuition
   * Taking a photograph from a real world: objects, lights, camera and optics
+
 ## 2 Overview of computer image generation
 
 ### 3D scene
@@ -77,7 +78,7 @@
 * pipeline stages
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
 
-## 3 Images and post-processing
+## 5 Images and post-processing
 * vector vs raster images
 * image formation: sampling and reconstruction
 * color; LDR; HDR
@@ -85,7 +86,7 @@
 * basics of postprocessing
   * tonemapping
 
-## 4 More on 3D scene modeling
+## 6 More on 3D scene modeling
 
 ### More on objects in 3D scene
 * Other sources of 3D models
@@ -123,7 +124,7 @@
 ### Interaction
   * Introducing user-input component
 
-## 5 More on Rendering
+## 7 More on Rendering
 
 * Rendering methods: real-time/interactive vs offline. Global illumination.
 * Advanced ray tracing:
@@ -139,7 +140,7 @@
  * translucent surfaces
  * sub-surface scattering
 
-## 5 More on Raster images and Post-processing
+## 8 More on Raster images and Post-processing
 * Operations made on rendered image:
   * image-processing
 
