@@ -27,7 +27,7 @@
 * Minimal image generation example: creation of 3D scene and rendering
   * GPU rasterization: python OpenGL or ThreeJS
   * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
-## Surface geometry
+## Introduction to geometry and mesh representations
 * polygonal techniques: RTR ch 16
 * sources of 3D data
 * triangles
@@ -45,6 +45,8 @@
     * https://www.matthewtancik.com/nerf
 ## Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
+## Curves and curved surfaces
+* 
 ## Raster Images
 * image formation: sampling and reconstruction
 * color
