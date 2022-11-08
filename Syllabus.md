@@ -12,15 +12,22 @@
   * Taking a photograph from a real world: objects, lights, camera and optics
 ## Overview of computer image generation
 
-### 3D scene: elements that make up virtual environment
-  * cameras, simple camera model: pinhole
-  * lights, simple light model: point light
-  * objects: triangulated mesh with simple material 
-### Rendering: calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
+### 3D scene
+  * Elements that make up virtual environment from which image is generated
+  * cameras; simple camera model: pinhole
+  * lights; simple light model: point light
+  * models/objects: triangulated mesh with simple material
+ 
+### Rendering: 
+  * calculating color or raster image pixels based on light-matter interaction of visible objects in the scene
   * perspective projection
   * visibility
   * light transport
   * shading
+  * Implementations:
+    * raytracing
+    * rasterization
+
 ### Image
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
 
@@ -31,12 +38,29 @@
 ### Literature:
 * https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
 
-## Introduction to geometry and mesh representations
-https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
-## Transforms: 
+## Foundations of 3D scene
+* Motivate with applications
+
+### Model
+* Foundation of geometry: 
+  * triangular mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
+  * Curves and curved surfaces - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
+* Foundation of material
+  * Normals, textures
+
+### Lights
+* Foundations of light: color and intensity
+* sources of light
+* fundamental light models: point, directional
+
+### Camera
+* Foundations of camera modeling
+* Pinhole camera
+
+### Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
-## Curves and curved surfaces
-https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
+
+
 ## Raster Images
 * image formation: sampling and reconstruction
 * color
