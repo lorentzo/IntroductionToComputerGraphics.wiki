@@ -33,6 +33,7 @@
 * triangles
 * geometry (shape): https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry
   /courses/the-pbr-guide-part-1)
+*  Subdivision surfaces and displacement 
 * How to create objects for a 3D scene?
   * modeling: manual modeling using DCC tools, procedural modeling, hybrid of manual and procedural modeling
     * hard-surface modeling: rigid bodies such as cars, buildings, etc.
@@ -77,15 +78,14 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curve
 * Operations made on rendered image:
   * tone mapping
   * image-processing
-## Beyond polygons:
-    * Alternative representations for geometry
-    * Skybox
-    * Sprites
-    * Billboarding
-    * Particles
-    * Points
-    * Voxels
-    * Curves and curved surfaces
+## Beyond polygons: Alternative representations of geometry
+  * SDFs
+  * Voxels
+  * Skybox
+  * Sprites
+  * Billboarding
+  * Particles
+  * Points
 ## Animation topics
   * Introducing time component
 ## Interaction topics
