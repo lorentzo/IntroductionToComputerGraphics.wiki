@@ -33,6 +33,14 @@
   * During ray-tracing, it is used to generate rays that travel along the vector between the pinhole and a point on the film, only those rays can contribute to that film location. The pinhole is used as the origin and the vector from the pinhole to the near plane as the ray’s direction. 
   * During rasterization, pyramidal viewing volume is used to determine which objects should be projected onto camera plane
 
+Topics:
+* pinhole size, exposure, depth of field and lenses
+* Focal Length, Angle Of View and Field of View
+* Film Size - Image Resolution and Frame Aspect Ratio
+* Near and Far Clipping Planes and the Viewing Frustum
+* The Near Clipping Plane and the Image Plane
+* Ray generation: ray-tracing
+* Projection: rasterization
 
 ## Literature
 * PBRT:
