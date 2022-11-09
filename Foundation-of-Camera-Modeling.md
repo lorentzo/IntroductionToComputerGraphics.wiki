@@ -6,6 +6,12 @@
   * This is called viewing volume.
   * For ray-tracing, camera is used to generate `viewing rays` which contribute to final image
   * For rasterization, viewing volume is used to determine which geometry is visible, which is than `projected` on camera plane.
+* Pinhole camera is simple to model, but neglects important effects that lenses have on light passing through them that occur with real cameras. 
+  * For example, everything rendered with a pinhole camera is in sharp focus
+  * modeling effect of lenses is important for accurately simulating the radiometry of image formation. 
+  * Camera lens systems also introduce various aberrations that affect the images that they form:
+    * `Vignetting` causes a darkening toward the edges of images due to less light making it through to the edges of the film or sensor than to the center
+    * `pincushion or barrel distortion` causes straight lines to be imaged as curves
 
 ## Pinhole Camera Model
 * Pinhole camera is light-tight box with a tiny hole at one end. When the hole is uncovered, light enters this hole and falls on a piece of photographic paper that is affixed to the other end of the box. Very long exposure times are necessary to get enough light on the film to form an image. 
@@ -17,7 +23,7 @@
 * Pinhole camera defines pyramidal viewing volume
   * During ray-tracing, it is used to generate rays that travel along the vector between the pinhole and a point on the film, only those rays can contribute to that film location. The pinhole is used as the origin and the vector from the pinhole to the near plane as the ray’s direction. 
   * During rasterization, pyramidal viewing volume is used to determine which objects should be projected onto camera plane
-  
+
 
 ## Literature
 * PBRT:
