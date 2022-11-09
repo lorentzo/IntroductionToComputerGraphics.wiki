@@ -52,9 +52,7 @@
   * Normals, textures
 
 ### Light sources
-* Foundations of light: color and intensity
-* sources of light
-* fundamental light models: point, directional
+Light sources Foundation: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Light-Sources-Modeling
 
 ### Camera
 Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundation-of-Camera-Modeling
