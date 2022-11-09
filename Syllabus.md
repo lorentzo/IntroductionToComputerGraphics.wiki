@@ -67,7 +67,9 @@
 * Motivate with applications
 * Analogy: taking photograph from a real world; interaction of objects and light
 * rendering equation
-* Rendering approaches
+* Rendering approaches solving rendering equation
+* Practical rendering approaches: raytracing and rasterization
+  * anti-aliasing and pixel sampling
 
 ### Foundations of Raytracing
 Image generation using raytracing: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Raytracing
