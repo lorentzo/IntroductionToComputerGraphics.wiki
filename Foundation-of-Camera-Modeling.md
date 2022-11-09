@@ -15,7 +15,7 @@
   * In this case, pinhole is called the `eye`
   * This is the abstraction that we are using for simulation.
 * Pinhole camera defines pyramidal viewing volume
-  * During ray-tracing, it is used to generate rays that travel along the vector between the pinhole and a point on the film, only those rays can contribute to that film location.
+  * During ray-tracing, it is used to generate rays that travel along the vector between the pinhole and a point on the film, only those rays can contribute to that film location. The pinhole is used as the origin and the vector from the pinhole to the near plane as the ray’s direction. 
   * During rasterization, pyramidal viewing volume is used to determine which objects should be projected onto camera plane
   
 
