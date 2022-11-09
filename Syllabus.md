@@ -51,7 +51,7 @@
 * Foundations of surface material
   * Normals, textures
 
-### Light
+### Light sources
 * Foundations of light: color and intensity
 * sources of light
 * fundamental light models: point, directional
