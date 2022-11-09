@@ -9,6 +9,9 @@
 * Pinhole camera is light-tight box with a tiny hole at one end. When the hole is uncovered, light enters this hole and falls on a piece of photographic paper that is affixed to the other end of the box. Very long exposure times are necessary to get enough light on the film to form an image. 
 * Connecting the pinhole to the edges of the film creates a double pyramid that extends into the scene. Objects that are not inside this pyramid cannot be imaged onto the film.
   * This defines a region of space that can potentially be imaged onto the film as the viewing volume. 
+* Another way to think about the pinhole camera is to place the film plane in front of the pinhole but at the same distance
+  * In this case, pinhole is called the `eye`
+  * This is the abstraction that we are using for simulation.
 
 ## Literature
 * PBRT:
