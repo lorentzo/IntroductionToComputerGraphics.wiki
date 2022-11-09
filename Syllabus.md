@@ -57,8 +57,7 @@
 * fundamental light models: point, directional
 
 ### Camera
-* Foundations of camera modeling
-* Pinhole camera
+Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundation-of-Camera-Modeling
 
 ### Transforms: 
 * https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
