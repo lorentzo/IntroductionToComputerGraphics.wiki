@@ -130,6 +130,7 @@ Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/Intr
 ## 7 More on Rendering
 
 * Motivate with applications
+* Acceleration datastructures and algorithms
 * More on Ray-tracing
   * BSDF
   * path-tracing
