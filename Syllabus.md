@@ -75,7 +75,7 @@ Image generation using raytracing: https://github.com/lorentzo/IntroductionToCom
 ### Graphics pipeline
 Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Graphics-Rendering-Pipeline-on-GPU
 
-## 5 Images and post-processing
+## 5 Foundations of Images and post-processing
 * Motivate with applications
 * vector vs raster images
 * image formation: sampling and reconstruction
