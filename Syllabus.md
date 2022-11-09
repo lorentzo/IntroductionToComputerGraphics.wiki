@@ -100,6 +100,7 @@ Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/Intr
   * Points
 * surface material modeling
   * BSDFs, PBR Textures
+  * Noise and procedural textures
   * material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
 
 ### More on light modeling
