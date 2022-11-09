@@ -45,8 +45,8 @@
 * Motivate with applications
 
 ### 3D models
-* Foundations of surface description
-  * triangular mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
+* Foundations of surface geometry
+  * Mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
   * Curves and curved surfaces - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
 * Foundations of surface material
   * Normals, textures
