@@ -67,6 +67,7 @@ Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComput
 * Analogy: taking photograph from a real world; interaction of objects and light
 * rendering equation
 * Rendering approaches solving rendering equation
+* real-time/interactive vs offline. Global illumination.
 * Practical rendering approaches: raytracing and rasterization
   * anti-aliasing and pixel sampling
 
@@ -105,7 +106,8 @@ Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/Intr
 
 ### More on light modeling
 * physical and non-physical lights
-* emissive surfaces
+* emissive surfaces/area lights
+  * shadow depends on light size
 * sun and sky
 
 ### More on camera modeling
@@ -130,12 +132,14 @@ Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/Intr
 ## 7 More on Rendering
 
 * Motivate with applications
-
-* Rendering methods: real-time/interactive vs offline. Global illumination.
-* Advanced ray tracing:
+* More on Ray-tracing
+  * BSDF
   * path-tracing
   * metropolis
-* Global illumination methods:
+  * Importance sampling
+* More on Rasterization
+  * shadows 
+* Other global illumination methods:
   * radiosity
   * photon mapping
 * Photo-realistic rendering vs NPR
