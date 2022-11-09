@@ -49,7 +49,7 @@
   * Mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
   * Curves and curved surfaces - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
 * Foundations of surface material
-  * Normals, textures
+  * shading information, textures
 
 ### Light sources
 Light sources Foundation: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Light-Sources-Modeling
