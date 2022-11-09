@@ -7,6 +7,7 @@
 * Simplified model of light source is based on ideal objects which have no size - delta/non-physical lights. Two main types of no-physical lights are:
   * spherical lights or point light sources - omnidirectional
   * directional or distant lights - directional light
+* Example of [light sources](https://github.com/appleseedhq/appleseed/wiki/Built-in-Entities#11-built-in-light-models)
 
 ## Distant lights 
 * Model as light rays which are parallel
