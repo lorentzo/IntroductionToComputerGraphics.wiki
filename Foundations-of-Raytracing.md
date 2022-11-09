@@ -19,5 +19,11 @@
 
 7. Ray propagation: We need to know what happens to the light traveling along a ray as it passes through space. If we are rendering a scene in a vacuum, light energy remains constant along a ray. Although true vacuums are unusual on Earth, they are a reasonable approximation for many environments. More sophisticated models are available for tracing rays through fog, smoke, the Earth’s atmosphere, and so on.
 
+### Steps:
+1. Generating viewing ray
+2. Calculating intersection
+3. Calculating light at intersection point: reflection models; specular, diffuse, glossy
+4. Shading
+
 ### Literature
 * PBRT: https://www.pbr-book.org/3ed-2018/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm
