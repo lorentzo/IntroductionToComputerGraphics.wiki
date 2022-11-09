@@ -109,6 +109,8 @@ Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/Intr
 
 ### More on camera modeling
 * lenses
+* depth of field 
+* motion blur
 
 ### Physics  
 * Kinematics
