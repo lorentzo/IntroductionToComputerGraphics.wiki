@@ -73,7 +73,7 @@ Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComput
 Image generation using raytracing: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Raytracing
 
 ### Graphics pipeline
-Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Rendering-on-GPU
+Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Graphics-Rendering-Pipeline-on-GPU
 
 ## 5 Images and post-processing
 * Motivate with applications
