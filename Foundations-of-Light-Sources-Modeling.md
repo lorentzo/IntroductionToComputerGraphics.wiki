@@ -22,6 +22,8 @@
 * ScratchAPixel: 
   * https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-lights
   * https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-spherical-light
-* PBRT: https://www.pbr-book.org/3ed-2018/Light_Sources
+* PBRT: 
+  * https://www.pbr-book.org/3ed-2018/Light_Sources
+  * https://www.pbr-book.org/3ed-2018/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm#LightDistribution
 * E. Lengyel: Foundations of Game Engine Development: Rendering, Ch. 8
 * Real-Time Rendering book: Ch. 5.2.
