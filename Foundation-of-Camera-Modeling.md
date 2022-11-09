@@ -3,7 +3,9 @@
 * Simplest camera model is Pinhole Camera Model.
 * More complex camera models (e.g., thin-lens, fish-eye or multi-lens [example](https://github.com/appleseedhq/appleseed/wiki/Built-in-Entities#4-built-in-camera-models)) are building on concept of Pinhole camera.
 * The most important function of the camera is to define the portion of the scene that will be recorded onto the film.
-  * viewing volume
+  * This is called viewing volume.
+  * For ray-tracing, camera is used to generate `viewing rays` which contribute to final image
+  * For rasterization, viewing volume is used to determine which geometry is visible, which is than `projected` on camera plane.
 
 ## Pinhole Camera Model
 * Pinhole camera is light-tight box with a tiny hole at one end. When the hole is uncovered, light enters this hole and falls on a piece of photographic paper that is affixed to the other end of the box. Very long exposure times are necessary to get enough light on the film to form an image. 
@@ -12,6 +14,10 @@
 * Another way to think about the pinhole camera is to place the film plane in front of the pinhole but at the same distance
   * In this case, pinhole is called the `eye`
   * This is the abstraction that we are using for simulation.
+* Pinhole camera defines pyramidal viewing volume
+  * During ray-tracing, it is used to generate rays that travel along the vector between the pinhole and a point on the film, only those rays can contribute to that film location.
+  * During rasterization, pyramidal viewing volume is used to determine which objects should be projected onto camera plane
+  
 
 ## Literature
 * PBRT:
