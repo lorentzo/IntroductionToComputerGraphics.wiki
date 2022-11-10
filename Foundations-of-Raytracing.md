@@ -25,5 +25,8 @@
 3. Calculating light at intersection point: reflection models; specular, diffuse, glossy
 4. Shading
 
+### Topics
+* anti-aliasing and pixel sampling
+
 ### Literature
 * PBRT: https://www.pbr-book.org/3ed-2018/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm
