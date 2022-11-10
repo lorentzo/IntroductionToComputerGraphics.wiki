@@ -1,0 +1,33 @@
+## Introduction
+* Raytracing is practical approach to solving global illumination
+  * enhancements
+* Rasterization can not inherently represent global illumination effects
+  * Additional methods for shadows
+* There are also other approaches dealing with global illumination
+  * Glimpse into photon-mapping, radiosity and others
+* Motivate with applications
+
+## More on Raytracing
+* Acceleration datastructures and algorithms
+* More on BSDF and scattering functions
+* Enhancements:
+  * path-tracing
+  * metropolis light transport
+  * Importance sampling
+* Volumetric rendering
+ * light scattering
+ * sky rendering
+ * translucent surfaces
+ * sub-surface scattering
+
+## More on Rasterization-based rendering
+  * shadows 
+  * AO
+  * CPU rasterization: In some cases this makes sense ([micropolygon or points rendering](https://www.cg.tuwien.ac.at/research/publications/2022/SCHUETZ-2022-PCC/))
+
+## Other global illumination methods:
+* radiosity
+* photon mapping
+
+## Photo-realistic rendering vs NPR
+* Photo-realism is not the only goal of computer graphics
