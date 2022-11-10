@@ -33,47 +33,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-i
 
 ## 6 More on 3D scene modeling
 
-* Motivate with applications
 
-### More on objects in 3D scene
-* Other sources of 3D models
-* alternative geometry representations
-  * SDFs
-  * Voxels
-  * Skybox
-  * Sprites
-  * Billboarding
-  * Particles
-  * Points
-* surface material modeling
-  * BSDFs, PBR Textures
-  * Noise and procedural textures
-  * material (substance) (Book: Digital modeling of material appearance) & [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
-
-### More on light modeling
-* physical and non-physical lights
-* emissive surfaces/area lights
-  * shadow depends on light size
-* sun and sky
-
-### More on camera modeling
-* lenses
-* depth of field 
-* motion blur
-
-### Physics  
-* Kinematics
-* collision detection
-* fluid simulation
-* rigid body simulation
-* cloth simulation
-* hair simulation
-
-### Animation
-  * Introducing time component
-
-### Interaction
-  * Introducing user-input component
 
 ## 7 More on Rendering
 
