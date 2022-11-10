@@ -47,7 +47,9 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-renderin
 ## 8 More on Raster images and Post-processing
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-raster-images-and-post-processing
 
-  
+## 9 Outro
+
+What now?
 
 
 
