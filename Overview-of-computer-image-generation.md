@@ -6,21 +6,32 @@ Image generation process relies on three main ingredients:
 * Display device: raster image
 
 ## 3D scene
-  * Elements that make up virtual environment from which image is generated
-  * cameras; simple camera model: pinhole
-  * lights; simple light model: point light
-  * models/objects: triangulated mesh with simple material
+* Elements that make up virtual environment from which image is generated
+* cameras; simple camera model: pinhole
+* lights; simple light model: point light
+* models/objects: triangulated mesh with simple material
  
 ## Rendering
-  * process of producing an image from the description of a 3D scene 
-  * calculating color of pixels in raster image based on light-matter interaction of visible objects in the scene
+* Process of producing an image from the description of a 3D scene 
+  * Calculating color of pixels in raster image based on light-matter interaction of visible objects in the scene
+* General rendering steps:
   * perspective projection
   * visibility
   * light transport
   * shading
-  * Implementations:
-    * raytracing
-    * rasterization
+* Rendering implementations:
+  * raytracing
+  * rasterization (Graphics pipeline on GPU)
 
 ## Image
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
+
+## Practical example
+Minimal image generation example: creation of 3D scene and rendering
+* GPU rasterization: python OpenGL or ThreeJS
+* Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
+
+## Literature:
+* ScratchAPixel: https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview
+* PBRT: https://www.pbr-book.org/3ed-2018/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm
+* Foundations of Game engine development (E. Lengyel): Ch 5.
