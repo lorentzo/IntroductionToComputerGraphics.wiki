@@ -1,3 +1,9 @@
+## Introduction
+* Rasterization-based rendering steps
+* Graphics rendering hardware (GPU) is optimized for performing rasterization-based rendering
+* Writing rendering pipeline that performs on GPU is done by using APIs such as OpenGL, Vulkan or Metal.
+* Rasterization can be also implemented on CPU (see later) but we will focus on using GPU.
+
 ## High-level pipeline
 
 Rendering image is done by invoking Graphics rendering pipeline containing several stages.
@@ -41,6 +47,10 @@ Once initiated, the pipeline operates in the following order:
 
 ### Topics:
 * anti-aliasing and pixel sampling
+
+## Practical example
+* Foundational implementation of rasterization based 
+
 
 ## Literature:
 * LearnOpenGL: https://learnopengl.com/Getting-started/Hello-Triangle
