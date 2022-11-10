@@ -22,7 +22,7 @@ Alternative geometry representations
 Surface material modeling
 * More on materials, BSDFs and  PBR Textures
   * Book: Digital modeling of material appearance
-  *  [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials
+  *  [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)
 * Noise and procedural textures
 
 
