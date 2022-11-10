@@ -25,8 +25,21 @@ Surface material modeling
   *  [Adobe PBR materials guide](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)
 * Noise and procedural textures
 
+Physics  
+* Kinematics
+* collision detection
+* fluid simulation
+* rigid body simulation
+* cloth simulation
+* hair simulation
 
-## More Light sources
+Animation
+  * Introducing time component
+
+Interaction
+  * Introducing user-input component
+
+## More on light sources
 * Physical and non-physical lights
   * emissive surfaces/area lights
   * shadow depends on light size
@@ -37,17 +50,3 @@ Surface material modeling
 * lenses
 * depth of field 
 * motion blur
-
-## Physics  
-* Kinematics
-* collision detection
-* fluid simulation
-* rigid body simulation
-* cloth simulation
-* hair simulation
-
-## Animation
-  * Introducing time component
-
-## Interaction
-  * Introducing user-input component
