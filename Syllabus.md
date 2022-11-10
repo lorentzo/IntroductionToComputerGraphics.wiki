@@ -38,8 +38,11 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-3D-scene
 * More on Camera models
 
 ## 7 More on Rendering
-
-
+https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-rendering
+* More on ray-tracing
+* More on rasterizuation
+* More on global illumination
+* NPR
 
 ## 8 More on Raster images and Post-processing
 * Motivate with applications
