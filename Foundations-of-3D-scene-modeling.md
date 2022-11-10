@@ -1,6 +1,6 @@
 ## Introduction
 * Motivate with applications
-* Foundational ingredients of 3D scene are covered in this chapter:
+* Foundational ingredients of 3D scene:
   * 3D models
   * Light sources
   * Cameras
