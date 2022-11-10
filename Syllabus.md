@@ -21,7 +21,10 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-3
   * Cameras
 
 ## 4 Foundations of rendering
-
+https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-rendering
+Methods to generate an image from a 3D scene. Practical approaches:
+* Raytracing
+* Graphics pipeline (GPU rasterization)
 
 ## 5 Foundations of Images and post-processing
 * Motivate with applications
