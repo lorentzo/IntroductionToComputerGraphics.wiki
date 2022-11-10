@@ -45,9 +45,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-renderin
 * NPR
 
 ## 8 More on Raster images and Post-processing
-* Motivate with applications
-* Operations made on rendered image:
-  * image-processing
+https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-raster-images-and-post-processing
 
   
 
