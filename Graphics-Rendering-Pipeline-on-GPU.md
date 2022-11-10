@@ -39,6 +39,9 @@ Once initiated, the pipeline operates in the following order:
 5.6. [Write Mask](https://www.khronos.org/opengl/wiki/Write_Mask)
 ```
 
+### Topics:
+* anti-aliasing and pixel sampling
+
 ## Literature:
 * LearnOpenGL: https://learnopengl.com/Getting-started/Hello-Triangle
 * OpenGL Wiki: https://www.khronos.org/opengl/wiki/Rendering_Pipeline_Overview
