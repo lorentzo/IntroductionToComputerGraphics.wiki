@@ -39,25 +39,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-3D-scene
 
 ## 7 More on Rendering
 
-* Motivate with applications
-* Acceleration datastructures and algorithms
-* More on Ray-tracing
-  * BSDF
-  * path-tracing
-  * metropolis
-  * Importance sampling
-* More on Rasterization
-  * shadows 
-  * CPU rasterization: In some cases this makes sense ([micropolygon or points rendering](https://www.cg.tuwien.ac.at/research/publications/2022/SCHUETZ-2022-PCC/))
-* Other global illumination methods:
-  * radiosity
-  * photon mapping
-* Photo-realistic rendering vs NPR
-* Volumetric rendering
- * light scattering
- * sky rendering
- * translucent surfaces
- * sub-surface scattering
+
 
 ## 8 More on Raster images and Post-processing
 * Motivate with applications
