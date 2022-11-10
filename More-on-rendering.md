@@ -22,10 +22,10 @@
 
 ## More on Rasterization-based rendering
   * shadows 
-  * AO
   * CPU rasterization: In some cases this makes sense ([micropolygon or points rendering](https://www.cg.tuwien.ac.at/research/publications/2022/SCHUETZ-2022-PCC/))
 
 ## Other global illumination methods:
+* AO as simplest approximation
 * radiosity
 * photon mapping
 
