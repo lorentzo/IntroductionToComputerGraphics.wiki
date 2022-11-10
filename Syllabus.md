@@ -11,6 +11,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Overview-of-comp
   * 3D scene
   * Rendering algorithm
   * Display device: raster image
+* Practical example
 
 ## 3 Foundations of 3D scene modeling
 
