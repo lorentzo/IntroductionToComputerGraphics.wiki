@@ -12,13 +12,6 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Overview-of-comp
   * Rendering algorithm
   * Display device: raster image
 
-### Minimal image generation example: creation of 3D scene and rendering
-  * GPU rasterization: python OpenGL or ThreeJS
-  * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
-
-### Literature:
-* https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/computer-discrete-raster
-
 ## 3 Foundations of 3D scene modeling
 
 * Motivate with applications
