@@ -1,4 +1,4 @@
-### General
+## Introduction
 
 * Raytracing is foundation for photo-realistic rendering
 * Raytracing is based on following path of a ray of light through a scene as it interacts with and bounces off objects in an environment
@@ -19,7 +19,7 @@
 
 7. Ray propagation: We need to know what happens to the light traveling along a ray as it passes through space. If we are rendering a scene in a vacuum, light energy remains constant along a ray. Although true vacuums are unusual on Earth, they are a reasonable approximation for many environments. More sophisticated models are available for tracing rays through fog, smoke, the Earth’s atmosphere, and so on.
 
-### Steps:
+## Steps:
 1. Generating viewing ray
 2. Calculating intersection
 3. Calculating light at intersection point: reflection models; specular, diffuse, glossy
@@ -28,5 +28,11 @@
 ### Topics
 * anti-aliasing and pixel sampling
 
-### Literature
+## Practical example:
+Elements of foundational ray-tracer: 
+* https://raytracing.github.io/books/RayTracingInOneWeekend.html
+* https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/ray-tracing-practical-example
+
+## Literature
 * PBRT: https://www.pbr-book.org/3ed-2018/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm
+* ScratchAPixel: https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work
