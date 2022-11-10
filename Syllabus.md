@@ -32,8 +32,10 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-i
 * Post-processing
 
 ## 6 More on 3D scene modeling
-
-
+https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-3D-scene-modeling
+* More one 3D Objects
+* More on Light sources
+* More on Camera models
 
 ## 7 More on Rendering
 
