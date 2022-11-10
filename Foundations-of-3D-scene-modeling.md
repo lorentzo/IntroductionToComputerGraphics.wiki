@@ -12,10 +12,10 @@ Foundations of surface geometry
 
 Foundations of surface material: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-on-Surface-Material
 
-### Light sources
+## Light sources
 Light sources Foundation: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Light-Sources-Modeling
 
-### Camera
+## Cameras
 Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundation-of-Camera-Modeling
 
 ### Transforms: 
