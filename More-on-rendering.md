@@ -7,7 +7,7 @@
   * Glimpse into photon-mapping, radiosity and others
 * Motivate with applications
 
-## More on Raytracing
+## More on Ray-tracing
 * Acceleration datastructures and algorithms
 * More on BSDF and scattering functions
 * Enhancements:
