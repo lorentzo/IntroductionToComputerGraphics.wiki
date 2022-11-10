@@ -27,13 +27,9 @@ Methods to generate an image from a 3D scene. Practical approaches:
 * Graphics pipeline (GPU rasterization)
 
 ## 5 Foundations of Images and post-processing
-* Motivate with applications
-* vector vs raster images
-* image formation: sampling and reconstruction
-* color; LDR; HDR
-* pixels
-* basics of postprocessing
-  * tonemapping
+https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-images-and-post-processing
+* Raster images and color
+* Post-processing
 
 ## 6 More on 3D scene modeling
 
