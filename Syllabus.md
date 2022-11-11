@@ -48,8 +48,8 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-renderin
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-raster-images-and-post-processing
 
 ## 9 Outro
-
-What now?
+* More applications: sci-vis (paraview)
+* How and what now?
 
 
 
