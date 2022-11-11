@@ -34,6 +34,8 @@
 
 ## Photo-realistic rendering vs NPR
 * Photo-realism is not the only goal of computer graphics
+* Material and shading for NPR look
+* Image-processing as NPR tool
 
 ## Outcomes
 * Practical understanding of advanced ray-tracing and rasterization
