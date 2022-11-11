@@ -48,7 +48,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-renderin
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-raster-images-and-post-processing
 
 ## 9 Outro
-* More applications: sci-vis (paraview)
+* More applications: expressive graphics, sci-vis (paraview), etc.
 * Software in production
 * How and what now?
 
