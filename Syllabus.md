@@ -22,7 +22,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-3
 
 ## 4 Foundations of rendering
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-rendering
-*Methods to generate an image from a 3D scene. Practical approaches:
+* Methods to generate an image from a 3D scene. Practical approaches:
   * Raytracing
   * Graphics pipeline (GPU rasterization)
 
