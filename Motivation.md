@@ -21,3 +21,5 @@ Taking a photograph from a real world: objects, lights, camera and optics
 * What is computer graphics
 * Applications of computer graphics
 * Computer graphics as image generation
+
+## Literature
