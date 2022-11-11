@@ -37,3 +37,4 @@
 * Foundations of how raytracing can be enhanced
 * Foundations of enhancing rasterization-based rendering
 * Foundations of different global illumination approaches
+* Foundations of NPR
