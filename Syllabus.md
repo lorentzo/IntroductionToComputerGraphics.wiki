@@ -37,18 +37,19 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-3D-scene
 * More on Light sources
 * More on Camera models
 
-## 7 More on Rendering
+## 7 More on rendering
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-rendering
 * More on ray-tracing
 * More on rasterizuation
 * More on global illumination
 * NPR
 
-## 8 More on Raster images and Post-processing
+## 8 More on raster images and post-processing
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-raster-images-and-post-processing
 
 ## 9 Outro
 * More applications: sci-vis (paraview)
+* Software in production
 * How and what now?
 
 
