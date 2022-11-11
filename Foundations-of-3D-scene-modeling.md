@@ -12,8 +12,10 @@ Foundations of surface geometry
 
 Foundations of surface material: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-on-Surface-Material
 
-### Transforms: 
 Foundations of transforms: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
+
+Practical example
+* How complex objects are simulated with introduced surface geometry and material representations
 
 ## Light sources
 Light sources Foundation: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Light-Sources-Modeling
@@ -27,3 +29,4 @@ Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComput
 * Understanding transformations
 * Sources of light and simple light models
 * Basics of how camera works and simple camera model
+* Practical knowledge of 3D modeling
