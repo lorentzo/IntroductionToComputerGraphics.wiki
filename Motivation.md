@@ -16,3 +16,8 @@ This course is not about art, design, game-development, film, visualization in e
 
 ## Glimpse into image generation: Intuition
 Taking a photograph from a real world: objects, lights, camera and optics
+
+## Outcomes
+* What is computer graphics
+* Applications of computer graphics
+* Computer graphics as image generation
