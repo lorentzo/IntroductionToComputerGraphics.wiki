@@ -42,6 +42,9 @@ Topics:
 * Ray generation: ray-tracing
 * Projection: rasterization
 
+For each topic:
+* Practical example (e.g., image) and technical explanation
+
 ## Literature
 * PBRT:
   * https://www.pbr-book.org/3ed-2018/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm#Cameras
