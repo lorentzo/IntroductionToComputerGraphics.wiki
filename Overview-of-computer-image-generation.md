@@ -7,9 +7,11 @@ Image generation process relies on three main ingredients:
 
 ## 3D scene
 * Elements that make up virtual environment from which image is generated
-* cameras; simple camera model: pinhole
-* lights; simple light model: point light
-* models/objects: triangulated mesh with simple material
+  * cameras; simple camera model: pinhole
+  * lights; simple light model: point light
+  * models/objects: triangulated mesh with simple material
+* How is a 3D scene made
+  * Modeling software: Blender, Maya, Max, Houdini
  
 ## Rendering
 * Process of producing an image from the description of a 3D scene 
@@ -19,12 +21,13 @@ Image generation process relies on three main ingredients:
   * visibility
   * light transport
   * shading
-* Rendering implementations:
-  * raytracing
-  * rasterization (Graphics pipeline on GPU)
+* Practical rendering implementations:
+  * raytracing software
+  * rasterization (Graphics pipeline on GPU) software
 
 ## Image
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
+* Image manipulation software
 
 ## Practical example
 Minimal image generation example: creation of 3D scene and rendering
@@ -35,6 +38,7 @@ Minimal image generation example: creation of 3D scene and rendering
 ## Outcomes
 * Three main components of image generation
 * Understanding basics of 3D scene, rendering and image
+* 3D scene, rendering and image software support
 
 ## Literature:
 * ScratchAPixel: https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview
