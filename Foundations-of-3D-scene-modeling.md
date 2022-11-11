@@ -1,5 +1,6 @@
 ## Introduction
 * Motivate with applications
+* NOTE: for each topic present complex scene and explain how it is made with foundations that are learned here
 * Foundational ingredients of 3D scene:
   * 3D models
   * Light sources
