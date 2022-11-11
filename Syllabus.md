@@ -1,4 +1,4 @@
-## 1 Motivation: 
+## 1 Motivation
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Motivation
 * What is Computer Graphics.
 * What can be done with computer graphics. Applications.
