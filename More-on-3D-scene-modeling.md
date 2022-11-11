@@ -50,3 +50,11 @@ Interaction
 * lenses
 * depth of field 
 * motion blur
+
+## Outcomes
+* Concepts of different geometry representations in a 3D scene
+* Basic understanding of physically based material modeling
+* Foundations of procedural modeling
+* Foundations of physics for animation
+* Concepts on different light models
+* Concepts on cameras with lenses
