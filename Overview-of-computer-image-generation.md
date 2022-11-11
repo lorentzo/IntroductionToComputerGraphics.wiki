@@ -30,6 +30,11 @@ Image generation process relies on three main ingredients:
 Minimal image generation example: creation of 3D scene and rendering
 * GPU rasterization: python OpenGL or ThreeJS
 * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
+* Show both in production environment software: Blender
+
+## Outcomes
+* Three main components of image generation
+* Understanding basics of 3D scene, rendering and image
 
 ## Literature:
 * ScratchAPixel: https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview
