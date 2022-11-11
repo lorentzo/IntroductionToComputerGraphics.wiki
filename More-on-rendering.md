@@ -32,3 +32,8 @@
 
 ## Photo-realistic rendering vs NPR
 * Photo-realism is not the only goal of computer graphics
+
+## Outcomes
+* Foundations of how raytracing can be enhanced
+* Foundations of enhancing rasterization-based rendering
+* Foundations of different global illumination approaches
