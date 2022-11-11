@@ -8,6 +8,7 @@
 * Motivate with applications
 
 ## More on Ray-tracing
+* Hands-on production software: Blender
 * Acceleration datastructures and algorithms
 * More on BSDF and scattering functions
 * Enhancements:
@@ -21,6 +22,7 @@
  * sub-surface scattering
 
 ## More on Rasterization-based rendering
+* Hands-on production software: Blender
   * shadows 
   * differed shading (gbuffer)
   * CPU rasterization: In some cases this makes sense ([micropolygon or points rendering](https://www.cg.tuwien.ac.at/research/publications/2022/SCHUETZ-2022-PCC/))
@@ -34,6 +36,7 @@
 * Photo-realism is not the only goal of computer graphics
 
 ## Outcomes
+* Practical understanding of advanced ray-tracing and rasterization
 * Foundations of how raytracing can be enhanced
 * Foundations of enhancing rasterization-based rendering
 * Foundations of different global illumination approaches
