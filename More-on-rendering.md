@@ -3,8 +3,8 @@
   * enhancements
 * Rasterization can not inherently represent global illumination effects
   * Additional methods for shadows
-* There are also other approaches dealing with global illumination
-  * Glimpse into photon-mapping, radiosity and others
+* Solving rendering equation and global illumination
+  * Raytracing vs radiosity
 * Motivate with applications
 
 ## More on Ray-tracing
