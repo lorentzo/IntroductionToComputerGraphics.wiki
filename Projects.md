@@ -10,8 +10,8 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 ### Low-level
 
-* Graphics pipeline renderer
-* Raytracing renderer
+* Graphics pipeline renderer: OpenGL or WebGL
+* Raytracing renderer: Python or C++
 
 ### Middle level
 
