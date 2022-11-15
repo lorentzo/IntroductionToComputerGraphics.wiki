@@ -29,8 +29,12 @@ Image generation process relies on three main ingredients:
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
 * Image manipulation software
 
-## Practical example
-Minimal image generation example: creation of 3D scene and rendering
+## Graphics programming example from scratch
+
+
+
+## Minimal image generation example
+Creation of 3D scene and rendering
 * GPU rasterization: python OpenGL or ThreeJS
 * Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html
 * Show both in production environment software: Blender
