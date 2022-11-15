@@ -43,3 +43,6 @@
 * Foundations of enhancing rasterization-based rendering
 * Foundations of different global illumination approaches
 * Foundations of NPR
+
+## Literature: 
+* Advanced Global illumination. Philip Dutre, Kavita Bala, Philippe Bekaert.
