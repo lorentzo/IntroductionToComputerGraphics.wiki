@@ -4,8 +4,8 @@ Computer Graphics is about generating images with a computer.
 
 ## Applications: what can we do with computer graphics. 
 Ability to understand nature, incorporate science and art with technology to create virtual environments that exist or never could have existed:
-* games: array of images generated based on user input
-* film/animation: array of images for given timeline
+* games: https://www.guerrilla-games.com/games (array of images generated based on user input)
+* film/animation: https://www.pixar.com/feature-films-launch (array of images for given timeline)
 * science visualization: https://www.youtube.com/watch?v=adhTmwYwOiA
 * engineering: https://www.autodesk.de/products/fusion-360/features#3d-modeling
 * art: https://refikanadol.com/
@@ -23,6 +23,6 @@ Taking a photograph from a real world: objects, lights, camera and optics
 ## Outcomes
 * What is computer graphics
 * Applications of computer graphics
-* Computer graphics as image generation
+* Aim of Computer graphics is to generate images
 
 ## Literature
