@@ -29,8 +29,14 @@ Image generation process relies on three main ingredients:
 * Computers are discrete and produce raster images: array of pixels - quantization and approximation
 * Image manipulation software
 
-## Graphics programming example from scratch
-
+## Image generation: an intuition
+* World is three-dimensional (another dimension is time, which we will cover bit later)
+* Using our vision (stereoscopic, foreshortening) we are able to sense the environment -> form images
+* We can not distinguish looking at image/mirror and actual world
+* CG is a tool to create:
+  * Virtual 3D world
+  * Images of 3D worlds to present to our visual system
+* 
 
 
 ## Minimal image generation example
