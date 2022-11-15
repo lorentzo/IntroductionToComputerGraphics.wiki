@@ -39,7 +39,19 @@ Image generation process relies on three main ingredients:
 * Often goal is to make photo-realistic images but expressive and non-photorealisic graphics is also very much developed
 * To describe a virtual world - a scene - we need:
   * Coordinate system. One main called the "world" with origin in (0,0,0). All other elements in the scene are placed in this coordinate system
-  * To represent an object in the scene, for example a box, we start by placing points of corners - vertices - in this world coordinate system. How those vertices (geometry) are connected is determined by topology. Topology defines how vertices are connected to form faces - generally speaking polygons; polygon meshes
+  * Way to represent an object in the scene; for example a box, we start by placing points of corners - vertices - in this world coordinate system. How those vertices (geometry) are connected is determined by topology. Topology defines how vertices are connected to form faces - generally speaking polygons; polygon meshes
+* To create an image of a virtual world we need:
+  * Canvas - image plane on which image is formed
+  * Viewing frustum and thus perspective projection
+  * Tracing lines from eye through image plane into world is a way to create an image (Durer machine) 
+  * This process is called rendering
+* CG is applied mathematics (especially geometry) where computers are used to solve calculations needed to form images in reasonable time
+* Important field of CG is Modeling which is dedicated to creating 3D models in a virtual world
+* Another important field of CG is Animation which is dedicated to moving 3D models in a virtual world - time component 
+* Animation and modeling can be also done using physical or mathematical models to produce elements of a scene such as fluids (water, smoke), hair, rigid bodies, growth, etc.
+* Rendering is much more to what we have seen for now. Due its complexity it is often separated into real-time (games, > 30fps) and offline rendering (animated film). GPU is dedicated to create real-time graphics. As time passes, border between real-time and offline is blued.
+
+Literature: https://www.scratchapixel.com/lessons/3d-basic-rendering/get-started 
 
 
 ## Minimal image generation example
