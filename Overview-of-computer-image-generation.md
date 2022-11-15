@@ -36,7 +36,10 @@ Image generation process relies on three main ingredients:
 * CG is a tool to create:
   * Virtual 3D world
   * Images of 3D worlds to present to our visual system
-* 
+* Often goal is to make photo-realistic images but expressive and non-photorealisic graphics is also very much developed
+* To describe a virtual world - a scene - we need:
+  * Coordinate system. One main called the "world" with origin in (0,0,0). All other elements in the scene are placed in this coordinate system
+  * To represent an object in the scene, for example a box, we start by placing points of corners - vertices - in this world coordinate system. How those vertices (geometry) are connected is determined by topology. Topology defines how vertices are connected to form faces - generally speaking polygons; polygon meshes
 
 
 ## Minimal image generation example
