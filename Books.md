@@ -8,8 +8,7 @@ Recommended books:
 * https://graphicscodex.com/syllabus.xml
 * Fundamentals of Computer Graphics
 * Computer Graphics: Principles and Practice
-* Real time rendering
-* ScratchAPixel
+* Real-time rendering
 
 Advanced books:
 * https://www.pbr-book.org/3ed-2018/Introduction/How_to_Proceed_through_This_Book
