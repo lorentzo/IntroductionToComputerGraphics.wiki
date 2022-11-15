@@ -27,10 +27,9 @@
   * differed shading (gbuffer)
   * CPU rasterization: In some cases this makes sense ([micropolygon or points rendering](https://www.cg.tuwien.ac.at/research/publications/2022/SCHUETZ-2022-PCC/))
 
-## Other global illumination methods:
+## Solving rendering equation and global illumination
 * AO as simplest approximation
-* radiosity
-* photon mapping
+* radiosity (vs raytracing)
 
 ## Photo-realistic rendering vs NPR
 * Photo-realism is not the only goal of computer graphics
