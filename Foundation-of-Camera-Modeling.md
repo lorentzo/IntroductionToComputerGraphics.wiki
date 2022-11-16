@@ -51,3 +51,5 @@ For each topic:
   * https://www.pbr-book.org/3ed-2018/Camera_Models
 * ScratchAPixel: https://www.scratchapixel.com/lessons/3d-basic-rendering/3d-viewing-pinhole-camera
 * E. Lengyel: Foundations of Game Engine Development, Ch. 6
+* Interesting links:
+  * Camera obscura: https://en.wikipedia.org/wiki/Camera_obscura
