@@ -20,12 +20,14 @@
 7. Ray propagation: We need to know what happens to the light traveling along a ray as it passes through space. If we are rendering a scene in a vacuum, light energy remains constant along a ray. Although true vacuums are unusual on Earth, they are a reasonable approximation for many environments. More sophisticated models are available for tracing rays through fog, smoke, the Earth’s atmosphere, and so on.
 
 ## Steps:
-1. Generating viewing ray
-2. Calculating intersection
+1. Camera and generating viewing ray
+2. Calculating ray-object intersection
 3. Calculating light at intersection point: reflection models; specular, diffuse, glossy
 4. Shading
 
 ### Topics
+* Non-Phyiscal lights
+* Shadows
 * anti-aliasing and pixel sampling
 
 ## Practical example:
