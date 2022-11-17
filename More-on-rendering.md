@@ -22,11 +22,16 @@
  * sub-surface scattering
 
 ## More on Rasterization-based rendering
-
-  * shadows 
-  * differed shading (gbuffer)
+* Advanced lighting models
+* Shadows
+* Normal mapping
+* Bloom
+* Differed shading and GBuffer
+* AO
 
 Advanced topics:
+* Parallax mapping
+* Displacement mapping
 * CPU rasterization: In some cases this makes sense ([micropolygon or points rendering](https://www.cg.tuwien.ac.at/research/publications/2022/SCHUETZ-2022-PCC/))
 
 ## Solving rendering equation and global illumination
@@ -46,4 +51,5 @@ Advanced topics:
 * Foundations of NPR
 
 ## Literature: 
+* https://learnopengl.com/
 * Advanced Global illumination. Philip Dutre, Kavita Bala, Philippe Bekaert.
