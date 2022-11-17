@@ -7,10 +7,13 @@
 * Practical rendering approaches: raytracing and rasterization
 
 ## Foundations of Raytracing
-Image generation using raytracing: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Raytracing
+Overview and practical implementation: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-of-Raytracing
 
-## Foundations of Graphics pipeline
-Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Graphics-Rendering-Pipeline-on-GPU
+Practical example on production software: Blender, Cyccles renderer 
+* Topics: https://docs.blender.org/manual/en/latest/render/cycles/index.html
+
+## Foundations of Graphics pipeline (GPU)
+Overview and practical implementation: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Graphics-Rendering-Pipeline-on-GPU
 
 Practical example on production software: Blender, EEVEE renderer 
 * Topics: https://docs.blender.org/manual/en/latest/render/eevee/index.html
