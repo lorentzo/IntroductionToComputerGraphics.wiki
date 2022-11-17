@@ -5,6 +5,16 @@ Image generation process relies on three main ingredients:
 * Rendering algorithm
 * Display device: raster image
 
+Those elements are intertwined:
+* rendering algorithm must understand how 3D scene is represented
+* 3D scene can be defined only with what is understood by rendering algorithm 
+
+Image generation software often has two main parts:
+* modeler - part of the software where 3D scene is defined
+* renderer - part of the software were 3D scene is used to form an image
+
+Renderer-modeler interaction is enabled through specified interface, API.
+
 ## 3D scene
 * Elements that make up virtual environment from which image is generated
   * cameras; simple camera model: pinhole
