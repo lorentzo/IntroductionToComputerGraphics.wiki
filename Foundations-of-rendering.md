@@ -12,6 +12,9 @@ Image generation using raytracing: https://github.com/lorentzo/IntroductionToCom
 ## Foundations of Graphics pipeline
 Image generation using Graphics Pipeline (GPU): https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Graphics-Rendering-Pipeline-on-GPU
 
+Practical example on production software: Blender, EEVEE renderer 
+* Topics: https://docs.blender.org/manual/en/latest/render/eevee/index.html
+
 ## Outcomes
 * Understanding the big picture of rendering
 * Practical approach to rendering based on raytracing
