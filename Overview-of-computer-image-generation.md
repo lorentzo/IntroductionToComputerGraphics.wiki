@@ -31,6 +31,7 @@ Renderer-modeler interaction is enabled through specified interface, API.
   * visibility
   * light transport
   * shading
+* Note that certain operations in rendering can not be so easily classified in one of the existing groups. Rendering term is also used to cover those operations (e.g., motion blur)
 * Practical rendering implementations:
   * raytracing software
   * rasterization (Graphics pipeline on GPU) software
