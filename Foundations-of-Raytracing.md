@@ -29,6 +29,8 @@
 * Non-Phyiscal lights
 * Shadows
 * anti-aliasing and pixel sampling
+* Surface normals: face normals, vertex normals
+* Smooth and flat shading 
 
 ## Practical example:
 Elements of foundational ray-tracer: 
