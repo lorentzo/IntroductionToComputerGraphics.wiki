@@ -31,6 +31,7 @@
 * anti-aliasing and pixel sampling
 * Surface normals: face normals, vertex normals
 * Smooth and flat shading 
+* BRDF: energy conservation and reciprocity 
 
 ## Practical example:
 Elements of foundational ray-tracer: 
