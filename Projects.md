@@ -9,7 +9,6 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 ## Predefined projects
 
 ### Low-level
----
 ***
 
 Coding up your renderer, modeling tool or post-processing effects! 
