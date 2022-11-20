@@ -28,7 +28,8 @@ Procedural modeling
 * Procedural meshes and curves
 
 Alternative geometry representations
-* SDFs
+* Implicit representation of shape - Computer graphics: Principles and Practice Book, chapter 24
+  * SDFs
 * Voxels
 * Points
 * Particles
