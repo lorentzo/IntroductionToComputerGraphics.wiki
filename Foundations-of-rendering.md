@@ -2,6 +2,7 @@
 * Motivate with applications
 * Analogy: taking photograph from a real world; interaction of objects and light
 * rendering equation
+* Light transport
 * Rendering approaches solving rendering equation
   * real-time/interactive vs offline. Global illumination.
 * Practical rendering approaches: raytracing and rasterization
