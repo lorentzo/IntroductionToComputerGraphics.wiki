@@ -9,7 +9,7 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 ## Predefined projects
 
 ### Low-level
-
+---
 Coding up your renderer, modeling tool or post-processing effects! 
 * Write documentation
 * Upload your code on Git host: GitHub, GitLab, BitBucket, etc.
@@ -29,7 +29,7 @@ Coding up your renderer, modeling tool or post-processing effects!
 * Simple rendering using OpenGL/WebGL or game engines: Godot, Unity, Unreal
 
 ### Middle level
-
+---
 Work using existing APIs on bit higher level for 3D scene modeling!
 * Write documentation
 * Upload your code/result on Git host: GitHub, GitLab, BitBucket, etc.
@@ -48,7 +48,7 @@ Work using existing APIs on bit higher level for 3D scene modeling!
 * Python geometry modeling: Blender, Maya
 
 ### High-level
-
+---
 Use high-lvl APIs and modeling interfaces to create 3D scene elements!
 * Write documentation
 * Upload your code/result on Git host: GitHub, GitLab, BitBucket, etc.
