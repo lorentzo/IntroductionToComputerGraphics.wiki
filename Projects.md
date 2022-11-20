@@ -19,6 +19,7 @@ Coding up your renderer, modeling tool or post-processing effects!
 * Raytracing renderer: Python or C++
 
 #### Write your own post-processing effects
+Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to implement
 * Bloom
 * DOF
 * Image-processing: edge detection
