@@ -41,3 +41,4 @@ Elements of foundational ray-tracer:
 ## Literature
 * PBRT: https://www.pbr-book.org/3ed-2018/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm
 * ScratchAPixel: https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work
+* ScratchAPixel https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-overview
