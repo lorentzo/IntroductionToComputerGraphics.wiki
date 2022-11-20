@@ -10,6 +10,8 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 ### Low-level
 ---
+***
+
 Coding up your renderer, modeling tool or post-processing effects! 
 * Write documentation
 * Upload your code on Git host: GitHub, GitLab, BitBucket, etc.
