@@ -10,11 +10,24 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 ### Low-level
 
+Coding up your renderer or modeling tool! 
+* Write documentation
+* Upload your code on Git host: GitHub, GitLab, BitBucket, etc.
+
 #### Write your own rendering engine using:
 * Graphics pipeline renderer: OpenGL or WebGL
 * Raytracing renderer: Python or C++
 
+### Write your own 3D modeling tool
+* Mesh/spline/voxels/points/sdfs modeling toolset
+* Simple rendering using OpenGL/WebGL or game engines: Godot, Unity, Unreal
+
 ### Middle level
+
+Work using existing APIs on bit higher level for 3D scene modeling!
+* Write documentation
+* Upload your code/result on Git host: GitHub, GitLab, BitBucket, etc.
+* Use sketchfab (https://sketchfab.com/) for showing models
 
 ### Interaction, animation and rendering features 
 * Model and animate objects in DCC Tool (e.g., Blender)
@@ -30,6 +43,11 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 ### High-level
 
+Work using existing APIs on bit higher level for 3D scene modeling!
+* Write documentation
+* Upload your code/result on Git host: GitHub, GitLab, BitBucket, etc.
+* Use sketchfab (https://sketchfab.com/) for showing models
+
 Environmental FX animation using physics solvers: Blender/Houdini
 * Fluids: liquids, gases
 * Rigid bodies
@@ -37,7 +55,13 @@ Environmental FX animation using physics solvers: Blender/Houdini
 * Hair
 * Fracture
 
+Character animation:
+* Pick existing 3D character model
+* Create Armature
+* Animate Armature
+
 Complex shape modeling
+* Characters, environments, assets
 * Curved and subdivision surfaces: Blender, Maya, 3DS MAX
 * Modifiers: Blender, Maya, 3DS Max
 
