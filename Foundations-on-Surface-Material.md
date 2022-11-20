@@ -10,6 +10,7 @@
 * Spatial variation of surface material by varying scattering parameters over surface
 
 ## Literature:
+* BOOK: DIGITAL MODELING OF MATERIAL APPERANCE (J. DORSEY)
 * PBRT, materials: https://www.pbr-book.org/3ed-2018/Materials
 * PBRT, reflection models: https://www.pbr-book.org/3ed-2018/Reflection_Models
 * PBRT, texture: https://www.pbr-book.org/3ed-2018/Texture
