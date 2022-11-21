@@ -19,8 +19,6 @@ Foundations of surface representations
 
 Foundations of surface material: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundations-on-Surface-Material
 
-Foundations of transforms: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
-
 Practical example
 * How complex objects are simulated with introduced surface geometry and material representations
 
@@ -29,6 +27,9 @@ Light sources Foundation: https://github.com/lorentzo/IntroductionToComputerGrap
 
 ## Cameras
 Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Foundation-of-Camera-Modeling
+
+## Transforms
+Foundations of transforms: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Transforms
 
 ## Outcomes
 * Basic surface geometry representation 
