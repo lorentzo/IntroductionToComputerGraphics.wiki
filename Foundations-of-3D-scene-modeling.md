@@ -8,10 +8,12 @@
 
 ## 3D models
 3D Model can be decomposed in:
-* Shape: https://www.cs.princeton.edu/courses/archive/spr05/cos426/lectures/12-reps.pdf
+* Shape: https://www.cs.princeton.edu/courses/archive/spr05/cos426/lectures/12-reps.pdf. Shape can be further decomposed in:
+  * Surface representation
+  * Volume representation
 * Material
 
-Foundations of surface geometry
+Foundations of surface representations
 * Mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
 * Curves and curved surfaces - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
 
