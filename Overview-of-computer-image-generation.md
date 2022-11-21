@@ -1,5 +1,7 @@
 ## Introduction
 
+In this chapter, students will be introduced with the big picture of computer image generation. This way it will be easier to dive into each topic specifically. Furthermore, in this chapter, student will be introduced with project and after this chapter they will be able to start with research and development of projects they decided on.
+
 Image generation process relies on three main ingredients: 
 * 3D scene
 * Rendering algorithm
