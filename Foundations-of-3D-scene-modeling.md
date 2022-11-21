@@ -31,3 +31,8 @@ Foundations of camera modeling: https://github.com/lorentzo/IntroductionToComput
 * Sources of light and simple light models
 * Basics of how camera works and simple camera model
 * Practical knowledge of 3D modeling
+
+## Literature and papers
+
+### Papers
+* https://www.researchgate.net/publication/226459690_Three-dimensional_Scene_Representations_Modeling_Animation_and_Rendering_Techniques
