@@ -8,7 +8,7 @@
 
 ## 3D models
 3D Model can be decomposed in:
-* Shape: https://www.cs.princeton.edu/courses/archive/spr05/cos426/lectures/12-reps.pdf. Shape can be further decomposed in:
+* Shape: [this](https://www.cs.princeton.edu/courses/archive/spr05/cos426/lectures/12-reps.pdf) and [this](https://www.cs.princeton.edu/courses/archive/spr05/cos426/lectures/12-reps.pdf). Shape can be further decomposed in:
   * Surface representation
   * Volume representation
 * Material
