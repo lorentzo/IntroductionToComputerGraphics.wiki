@@ -7,6 +7,10 @@
   * Cameras
 
 ## 3D models
+3D Model can be decomposed in:
+* Shape: https://www.cs.princeton.edu/courses/archive/spr05/cos426/lectures/12-reps.pdf
+* Material
+
 Foundations of surface geometry
 * Mesh - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Geometry-and-Mesh
 * Curves and curved surfaces - https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Curves-and-Curved-Surfaces
