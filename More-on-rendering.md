@@ -52,4 +52,5 @@ Advanced topics:
 
 ## Literature: 
 * https://learnopengl.com/
+* https://cgg.mff.cuni.cz/~jaroslav/gicourse2010/
 * Advanced Global illumination. Philip Dutre, Kavita Bala, Philippe Bekaert.
