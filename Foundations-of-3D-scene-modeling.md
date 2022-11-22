@@ -42,4 +42,4 @@ Foundations of transforms: https://github.com/lorentzo/IntroductionToComputerGra
 ## Literature and papers
 
 ### Papers
-* https://www.researchgate.net/publication/226459690_Three-dimensional_Scene_Representations_Modeling_Animation_and_Rendering_Techniques
+* https://www.researchgate.net/publication/226459690_Three-dimensional_Scene_Representations_Modeling_Animation_and_Rendering_Techniques -> references!
