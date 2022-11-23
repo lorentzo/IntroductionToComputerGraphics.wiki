@@ -54,8 +54,10 @@ Other sources of 3D models
   * shadow depends on light size
 * sun and sky
 * Environment mapping and Skybox
+* exposure
 
 ## More on camera modeling
+* exposure
 * lenses
 * depth of field 
 * motion blur
