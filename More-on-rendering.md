@@ -22,6 +22,7 @@
  * sub-surface scattering
 
 ## More on Rasterization-based rendering
+* Geometry processing stage: geometry and tessellation shaders
 * Advanced lighting models
 * Shadows
 * Normal mapping
