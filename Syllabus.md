@@ -40,7 +40,7 @@ https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-3D-scene
 ## 7 More on rendering
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/More-on-rendering
 * More on ray-tracing
-* More on rasterizuation
+* More on rasterization
 * More on global illumination
 * NPR
 
