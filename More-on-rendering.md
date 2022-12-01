@@ -22,6 +22,7 @@
  * sub-surface scattering
 
 ## More on Rasterization-based rendering
+* Deeper dive on GPU and graphical pipeline stages - Real time rendering book chapters 18 and 23
 * Geometry processing stage: geometry and tessellation shaders
 * Advanced lighting models
 * Shadows
