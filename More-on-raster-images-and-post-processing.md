@@ -7,6 +7,7 @@
 ## Post-processing
 * Operations made on rendered image:
   * image-processing
+* compositing
 
 ## Outcomes
 * Foundations of intensity and color in raster images
