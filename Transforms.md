@@ -50,7 +50,9 @@
 #### Concatenation of Transforms
 * Non-commutativity of matrix multiplication -> order of multiplication matters!
 * TRS
-* Rigid body transforms - concatenation of rotation and translation matrices
+
+#### Rigid body transforms
+Rigid body transforms - concatenation of rotation and translation matrices
   * Look At Matrix
 
 #### Normal transform
