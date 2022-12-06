@@ -20,7 +20,7 @@
  * sky rendering
  * translucent surfaces
  * sub-surface scattering
-- Real-time ray tracing: https://www.realtimerendering.com/raytracing.html
+- Real-time ray tracing: https://www.realtimerendering.com/raytracing.html, http://rtintro.realtimerendering.com/
 
 ## More on Rasterization-based rendering
 * Deeper dive on GPU and graphical pipeline stages - Real time rendering book chapters 18 and 23
