@@ -11,7 +11,7 @@
 Physics  
 * Kinematics
 * collision detection
-* fluid simulation
+* fluid simulation: http://graphics.cs.cmu.edu/nsp/course/15-464/Fall09/papers/StamFluidforGames.pdf
 * rigid body simulation
 * cloth simulation
 * hair simulation
