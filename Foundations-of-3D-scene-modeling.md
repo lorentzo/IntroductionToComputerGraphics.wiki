@@ -44,3 +44,4 @@ Foundations of transforms: https://github.com/lorentzo/IntroductionToComputerGra
 ### Papers
 * Dorsey, material modeling: https://www.researchgate.net/publication/234814482_Digital_modeling_of_the_appearance_of_materials
 * https://www.researchgate.net/publication/226459690_Three-dimensional_Scene_Representations_Modeling_Animation_and_Rendering_Techniques -> references!
+* General material modeling: https://diglib.eg.org/handle/10.2312/2632928
