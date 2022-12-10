@@ -31,6 +31,7 @@ Courses:
 * Carnegie Mellon: http://15462.courses.cs.cmu.edu/fall2022/
 * Cornell: https://cornellcswiki.gitlab.io/classes/CS4620.html
 * Udacity: https://www.udacity.com/course/interactive-3d-graphics--cs291
+* https://courses.compute.dtu.dk/02941/
 
 Courses (MSc-level):
 * TU Wien course on ray tracing and global illumination: https://users.cg.tuwien.ac.at/zsolnai/gfx/rendering-course/ (MSc-level)
