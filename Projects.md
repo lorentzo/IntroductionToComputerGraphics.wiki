@@ -1,4 +1,4 @@
-## Intro
+# Intro
 
 Student can choose:
 * Predefined project
@@ -6,10 +6,9 @@ Student can choose:
 
 Predefined projects are separated by layers of abstraction and expected outcomes.
 
-## Predefined projects
+# Predefined projects
 
-### Low-mid level
-***
+## Low-mid level
 
 Coding up your renderer, modeling tool or post-processing effects! 
 * Write documentation
@@ -30,8 +29,8 @@ Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to impl
 * Mesh/spline/voxels/points/sdfs modeling toolset
 * Simple rendering using OpenGL/WebGL or game engines: Godot, Unity, Unreal
 
-### Mid-high level
----
+## Mid-high level
+
 Work using existing APIs on bit higher level for 3D scene modeling!
 * Write documentation
 * Upload your code/result on Git host: GitHub, GitLab, BitBucket, etc.
@@ -66,6 +65,6 @@ Work using existing APIs on bit higher level for 3D scene modeling!
 * Curved and subdivision surfaces: Blender, Maya, 3DS MAX
 * Modifiers: Blender, Maya, 3DS Max
 
-## Custom
+# Custom
 
 Propose your own project idea.
