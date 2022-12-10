@@ -8,7 +8,7 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 ## Predefined projects
 
-### Low-level
+### Low-mid level
 ***
 
 Coding up your renderer, modeling tool or post-processing effects! 
@@ -30,7 +30,7 @@ Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to impl
 * Mesh/spline/voxels/points/sdfs modeling toolset
 * Simple rendering using OpenGL/WebGL or game engines: Godot, Unity, Unreal
 
-### Middle level
+### Mid-high level
 ---
 Work using existing APIs on bit higher level for 3D scene modeling!
 * Write documentation
@@ -48,13 +48,6 @@ Work using existing APIs on bit higher level for 3D scene modeling!
 #### Procedural shape modeling
 * Geometry nodes in Blender/Houdini
 * Python geometry modeling: Blender, Maya
-
-### High-level
----
-Use high-lvl APIs and modeling interfaces to create 3D scene elements!
-* Write documentation
-* Upload your code/result on Git host: GitHub, GitLab, BitBucket, etc.
-* Use sketchfab (https://sketchfab.com/) for showing models
 
 #### Environmental FX animation using physics solvers: Blender/Houdini
 * Fluids: liquids, gases
