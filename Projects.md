@@ -8,28 +8,46 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 # Predefined projects
 
-## Low-mid level
+## Low level (mostly coding and low-level APIs)
 
-Coding up your renderer, modeling tool or post-processing effects! 
-* Write documentation
-* Upload your code on Git host: GitHub, GitLab, BitBucket, etc.
+### Write ray-tracing-based renderer (CPU)
 
-#### Write your own rendering engine using:
-* Graphics pipeline renderer: OpenGL or WebGL
-* Raytracing renderer: Python or C++
+Any language (e.g., C++, Pyhton)
 
-#### Write your own post-processing effects
-Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to implement
-* Bloom
-* DOF
-* Image-processing: edge detection
-* Toon shading
+Tasks:
+1. Define camera
+2. Define shape: analytic sphere (positioning and intersection information)
+3. Define light: shape with emissive material
+4. Define object: shape with diffuse material
+5. Define more complex shape (positioning and intersection information)
+6. Material system: diffuse, specular, glossy
+7. Animated shape
+8. Small 3D scene with all elements.
 
-#### Write your own 3D modeling tool
-* Mesh/spline/voxels/points/sdfs modeling toolset
-* Simple rendering using OpenGL/WebGL or game engines: Godot, Unity, Unreal
+Results:
+* Code
+* Write documentation: code, usage, project explanation, work process, developed methods, results, future work.
+* Upload your code, documentation and results on Git host: GitHub, GitLab, BitBucket, etc. Write readme for how to run the code.
 
-## Mid-high level
+### Write rasterization-based renderer (GPU)
+
+Any language (e.g., Python or C++). 
+
+Any API (e.g., OpenGL or WebGL)
+
+Tasks:
+1. Define camera
+2. Use assimp (or other importer/exporter) library for importing sphere triangulated shape
+3. Create point light
+4. Write vertex buffers for imported shape
+5. Write vertex shader program
+6. Write fragment shader program
+7. Add camera movement
+8. Add material library: diffuse, specular, glossy
+9. Write textures
+8. Small 3D scene with all elements.
+
+## High level (mosty working with modeling tools or higher level APIs)
 
 Work using existing APIs on bit higher level for 3D scene modeling!
 * Write documentation
@@ -67,4 +85,15 @@ Work using existing APIs on bit higher level for 3D scene modeling!
 
 # Custom
 
-Propose your own project idea.
+If student decides on custom project, then project roadmap must be written and discussed.
+
+#### Write your own post-processing effects
+Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to implement
+* Bloom
+* DOF
+* Image-processing: edge detection
+* Toon shading
+
+#### Write your own 3D modeling tool
+* Mesh/spline/voxels/points/sdfs modeling toolset
+* Simple rendering using OpenGL/WebGL or game engines: Godot, Unity, Unreal
