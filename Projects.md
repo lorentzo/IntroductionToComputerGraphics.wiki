@@ -4,7 +4,9 @@ Student can choose:
 * Predefined project
 * Custom project
 
-Predefined projects are separated by layers of abstraction and expected outcomes.
+Predefined projects are separated by layers of abstraction and expected outcomes. 
+
+Each project contains several steps where each step brings certain amount of points.
 
 # Predefined projects
 
