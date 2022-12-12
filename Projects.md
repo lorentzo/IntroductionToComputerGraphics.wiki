@@ -24,11 +24,6 @@ Tasks:
 7. Animated shape
 8. Small 3D scene with all elements.
 
-Results:
-* Code
-* Write documentation: code, usage, project explanation, work process, developed methods, results, future work.
-* Upload your code, documentation and results on Git host: GitHub, GitLab, BitBucket, etc. Write readme for how to run the code.
-
 ### Write rasterization-based renderer (GPU)
 
 Any language (e.g., Python or C++). 
@@ -47,7 +42,22 @@ Tasks:
 9. Write textures
 8. Small 3D scene with all elements.
 
+### Results and Outcomes:
+
+Results:
+* Code
+* Write documentation: code, usage, project explanation, work process, developed methods, results, future work.
+* Upload your code, documentation and results on Git host: GitHub, GitLab, BitBucket, etc. Write readme for how to run the code.
+
+Outcomes:
+1. Understanding rendering pipeline
+2. Understanding how 3D scene elements are represented: lights, cameras, objects
+
 ## High level (mostly working with modeling tools or higher level APIs - focus on modeling)
+
+### Outcomes:
+1. Understanding rendering pipeline
+2. Understanding how 3D scene elements are represented: lights, cameras, objects
 
 Work using existing APIs on bit higher level for 3D scene modeling!
 * Write documentation
