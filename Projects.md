@@ -55,7 +55,7 @@ Outcomes:
 
 ## High level (mostly working with modeling/interaction tools or higher level APIs - focus on modeling)
 
-### Physics simulation in DCC
+### Physics simulation and animation in DCC
 
 Any modeling tool, but recommended: Blender or Houdini
 1. Investigate fluid models and artists parameters
@@ -65,7 +65,7 @@ Any modeling tool, but recommended: Blender or Houdini
 4. Investigate cloth models and artistic parameters
 5. Cloth model: cloth on wind
 
-### Interaction, animation and rendering features 
+### Modeling and interaction
 * Model and animate objects in DCC Tool (e.g., Blender)
 * Export and create a scene in Three.JS, Unity, Godot or Unreal
 * Create interaction with 3D scene or rendering style using API
@@ -120,3 +120,13 @@ Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to impl
 * Fluids: gases, smoke and fire
 * Hair
 * Fracture
+
+#### Want to develop a game?
+* Let's talk!
+
+#### Want to apply graphics on domain you find interesting?
+* Medicine?
+* simulations?
+
+#### Want to create small animation?
+* let's talk!
