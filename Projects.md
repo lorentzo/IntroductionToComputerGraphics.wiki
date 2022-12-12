@@ -53,18 +53,19 @@ Outcomes:
 1. Understanding rendering pipeline
 2. Understanding how 3D scene elements are represented: lights, cameras, objects
 
-## High level (mostly working with modeling tools or higher level APIs - focus on modeling)
+## High level (mostly working with modeling/interaction tools or higher level APIs - focus on modeling)
 
-### Outcomes:
-1. Understanding rendering pipeline
-2. Understanding how 3D scene elements are represented: lights, cameras, objects
+### Physics simulation in DCC
 
-Work using existing APIs on bit higher level for 3D scene modeling!
-* Write documentation
-* Upload your code/result on Git host: GitHub, GitLab, BitBucket, etc.
-* Use sketchfab (https://sketchfab.com/) for showing models
+Any modeling tool, but recommended: Blender or Houdini
+1. Investigate fluid models and artists parameters
+2. Fluid simulation: liquids (water, honey)
+3. Investigate rigid body models and artists parameters
+3. Rigid body: rigid body collisions (cubes)
+4. Investigate cloth models and artistic parameters
+5. Cloth model: cloth on wind
 
-#### Interaction, animation and rendering features 
+### Interaction, animation and rendering features 
 * Model and animate objects in DCC Tool (e.g., Blender)
 * Export and create a scene in Three.JS, Unity, Godot or Unreal
 * Create interaction with 3D scene or rendering style using API
@@ -76,23 +77,30 @@ Work using existing APIs on bit higher level for 3D scene modeling!
 * Geometry nodes in Blender/Houdini
 * Python geometry modeling: Blender, Maya
 
-#### Environmental FX animation using physics solvers: Blender/Houdini
-* Fluids: liquids, gases
-* Rigid bodies
-* Cloth
-* Hair
-* Fracture
-
 #### Complex shape modeling
 * Characters, environments, assets
 * Curved and subdivision surfaces: Blender, Maya, 3DS MAX
 * Modifiers: Blender, Maya, 3DS Max
 
+### Results and outcomes:
+
+Results:
+1. 3D scene 
+2. Documentation: usage, project explanation, work process, used methods, results, future work.
+3. Upload results and documentation on Git host: GitHub, GitLab, BitBucket, etc. Write readme for how to run the code. 
+4. (Optional). Use community to show your work: e.g., https://sketchfab.com/, https://www.artstation.com/
+
+Outcomes:
+1. Skills with industry-standard modeling or interaction tools
+2. Understanding how 3D scene elements are modeled: lights, cameras, objects
+
+
+
 # Custom
 
 If student decides on custom project, then project roadmap must be written and discussed.
 
-#### (low abstraction level) Write your own post-processing effects
+#### (low abstraction level) Write your own post-processing effects and rendering features
 Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to implement
 * Bloom
 * DOF
@@ -107,3 +115,8 @@ Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to impl
 * Pick existing 3D character model
 * Create Armature
 * Animate Armature
+
+#### (high abstraction level) Environmental FX animation using physics solvers: Blender/Houdini
+* Fluids: gases, smoke and fire
+* Hair
+* Fracture
