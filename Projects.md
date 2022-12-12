@@ -8,7 +8,7 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 # Predefined projects
 
-## Low level (mostly coding and low-level APIs)
+## Low level (mostly coding and low-level APIs - focus on rendering)
 
 ### Write ray-tracing-based renderer (CPU)
 
@@ -47,7 +47,7 @@ Tasks:
 9. Write textures
 8. Small 3D scene with all elements.
 
-## High level (mostly working with modeling tools or higher level APIs)
+## High level (mostly working with modeling tools or higher level APIs - focus on modeling)
 
 Work using existing APIs on bit higher level for 3D scene modeling!
 * Write documentation
