@@ -8,6 +8,8 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 Each project contains several steps where each step brings certain amount of points.
 
+Projects are currently for individual work. Team work?
+
 # Predefined projects
 
 ## Low level (mostly coding and low-level APIs - focus on rendering)
