@@ -65,26 +65,16 @@ Any modeling tool, but recommended: Blender or Houdini
 1. Investigate fluid models and artists parameters
 2. Fluid simulation: liquids (water, honey)
 3. Investigate rigid body models and artists parameters
-3. Rigid body: rigid body collisions (cubes)
-4. Investigate cloth models and artistic parameters
-5. Cloth model: cloth on wind
+4. Rigid body: rigid body collisions (cubes)
+5. Investigate cloth models and artistic parameters
+6. Cloth model: cloth on wind
 
 ### Modeling and interaction
-* Model and animate objects in DCC Tool (e.g., Blender)
-* Export and create a scene in Three.JS, Unity, Godot or Unreal
-* Create interaction with 3D scene or rendering style using API
-
-#### Procedural material modeling
-* Create materials using scattering functions, image and procedural textures using Blender, Godot, Unity or Unreal node/shader system
-
-#### Procedural shape modeling
-* Geometry nodes in Blender/Houdini
-* Python geometry modeling: Blender, Maya
-
-#### Complex shape modeling
-* Characters, environments, assets
-* Curved and subdivision surfaces: Blender, Maya, 3DS MAX
-* Modifiers: Blender, Maya, 3DS Max
+1. Model objects in a DCC tool (blender): complex shape modeling using procedural tools, modifiers, shape representations
+2. Transfer objects from DCC to interactive environment (e.g., Unity, Godot, Three.js, Unreal)
+3. Create materials for objects (noding or scripting system)
+4. Add lights and camera in interactive environment
+5. Script interaction with objects and movement in the scene (camera movement)
 
 ### Results and outcomes:
 
@@ -98,11 +88,9 @@ Outcomes:
 1. Skills with industry-standard modeling or interaction tools
 2. Understanding how 3D scene elements are modeled: lights, cameras, objects
 
-
-
 # Custom
 
-Nothing above arises your interest? No problem, projects possibilities with computer graphics are endless! Introduce your own topic!
+Nothing above arises your interest of fits you? No problem, projects possibilities with computer graphics are endless! Introduce your own topic!
 * Write project proposal
 * Write roadmap
 
@@ -128,6 +116,18 @@ Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to impl
 * Fluids: gases, smoke and fire
 * Hair
 * Fracture
+
+#### (high abstraction level) Procedural material modeling
+* Create materials using scattering functions, image and procedural textures using Blender, Godot, Unity or Unreal node/shader system
+
+#### (high abstraction level) Procedural shape modeling
+* Geometry nodes in Blender/Houdini
+* Python geometry modeling: Blender, Maya
+
+#### (high abstraction level) Complex shape modeling
+* Characters, environments, assets
+* Curved and subdivision surfaces: Blender, Maya, 3DS MAX
+* Modifiers: Blender, Maya, 3DS Max
 
 #### Want to develop a game?
 * Let's talk!
