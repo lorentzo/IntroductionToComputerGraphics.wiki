@@ -10,6 +10,8 @@ Predefined projects are separated by layers of abstraction and expected outcomes
 
 ## Low level (mostly coding and low-level APIs - focus on rendering)
 
+This might be interesting for students into graphics programming and rendering pipelines. This knowledge can be applied on any application of computer graphics since it is essential to any rendering system.
+
 ### Write ray-tracing-based renderer (CPU)
 
 Any language (e.g., C++, Pyhton)
@@ -55,6 +57,8 @@ Outcomes:
 
 ## High level (mostly working with modeling/interaction tools or higher level APIs - focus on modeling)
 
+This might be interesting to students who want to apply graphics to particular disciplines while learning tools needed to do so.
+
 ### Physics simulation and animation in DCC
 
 Any modeling tool, but recommended: Blender or Houdini
@@ -98,7 +102,11 @@ Outcomes:
 
 # Custom
 
-If student decides on custom project, then project roadmap must be written and discussed.
+Nothing above arises your interest? No problem, projects possibilities with computer graphics are endless! Introduce your own topic!
+* Write project proposal
+* Write roadmap
+
+Ideas for projects follow:
 
 #### (low abstraction level) Write your own post-processing effects and rendering features
 Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to implement
