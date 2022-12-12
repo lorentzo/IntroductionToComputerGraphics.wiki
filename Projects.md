@@ -47,7 +47,7 @@ Tasks:
 9. Write textures
 8. Small 3D scene with all elements.
 
-## High level (mosty working with modeling tools or higher level APIs)
+## High level (mostly working with modeling tools or higher level APIs)
 
 Work using existing APIs on bit higher level for 3D scene modeling!
 * Write documentation
@@ -73,11 +73,6 @@ Work using existing APIs on bit higher level for 3D scene modeling!
 * Hair
 * Fracture
 
-#### Character animation:
-* Pick existing 3D character model
-* Create Armature
-* Animate Armature
-
 #### Complex shape modeling
 * Characters, environments, assets
 * Curved and subdivision surfaces: Blender, Maya, 3DS MAX
@@ -87,13 +82,18 @@ Work using existing APIs on bit higher level for 3D scene modeling!
 
 If student decides on custom project, then project roadmap must be written and discussed.
 
-#### Write your own post-processing effects
+#### (low abstraction level) Write your own post-processing effects
 Write basic renderer (OpenGL) or use game engines (Godot, Unity, Unreal) to implement
 * Bloom
 * DOF
 * Image-processing: edge detection
 * Toon shading
 
-#### Write your own 3D modeling tool
+#### (low abstraction level) Write your own 3D modeling tool
 * Mesh/spline/voxels/points/sdfs modeling toolset
 * Simple rendering using OpenGL/WebGL or game engines: Godot, Unity, Unreal
+
+#### (high abstraction level) Character animation:
+* Pick existing 3D character model
+* Create Armature
+* Animate Armature
