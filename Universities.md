@@ -22,10 +22,10 @@ Universities:
 * Cornell: https://www.cs.cornell.edu/research/graphics
 
 Courses:
-* Princeton, Computer graphics: https://www.cs.princeton.edu/courses/archive/spring19/cos426/syllabus.php
+* **Princeton**, Computer graphics: https://www.cs.princeton.edu/courses/archive/spring19/cos426/syllabus.php
+* **Stanford**, Introduction to Computer Graphics and Imaging: http://web.stanford.edu/class/cs148/lectures.html
+* **Berkeley**, Computer Graphics and Imaging: https://cs184.eecs.berkeley.edu/sp22
 * Utah, Introduction to Computer Graphics: https://graphics.cs.utah.edu/courses/cs4600/fall2022/
-* Stanford, Introduction to Computer Graphics and Imaging: http://web.stanford.edu/class/cs148/lectures.html
-* Berkeley, Computer Graphics and Imaging: https://cs184.eecs.berkeley.edu/sp22
 * MIT, Computer Graphics: https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/lecture-notes/
 * KAIST, Computer Graphics: http://vclab.kaist.ac.kr/cs380/index.html
 * Carnegie Mellon: http://15462.courses.cs.cmu.edu/fall2022/
