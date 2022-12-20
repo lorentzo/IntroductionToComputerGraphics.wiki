@@ -9,3 +9,5 @@
 * Syllabus: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Syllabus
 
 * Projects: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Projects
+
+* 3D modeling: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/3D-modeling
