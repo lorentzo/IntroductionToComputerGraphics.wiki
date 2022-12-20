@@ -41,8 +41,9 @@ Tasks:
 2. Use assimp (or other importer/exporter) library for importing sphere triangulated shape
 3. Create point light
 4. Write vertex buffers for imported shape
-5. Write vertex shader program
-6. Write fragment shader program
+5. Write vertex shader program 
+6. Write fragment shader program which uses facing ratio for shading: https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-normals
+6.1. Write fragment shader program which uses point light for shading
 7. Add camera movement
 8. Add material library: diffuse, specular, glossy
 9. Write textures
