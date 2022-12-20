@@ -37,17 +37,17 @@ Any language (e.g., Python or C++).
 Any API (e.g., OpenGL or WebGL)
 
 Tasks:
-1. Define camera
-2. Use assimp (or other importer/exporter) library for importing sphere triangulated shape
-3. Create point light
-4. Write vertex buffers for imported shape
-5. Write vertex shader program 
-6. Write fragment shader program which uses facing ratio for shading: https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-normals
-6.1. Write fragment shader program which uses point light for shading
-7. Add camera movement
-8. Add material library: diffuse, specular, glossy
-9. Write textures
-8. Small 3D scene with all elements.
+* Define camera
+* Use assimp (or other importer/exporter) library for importing sphere triangulated shape
+* Create point light
+* Write vertex buffers for imported shape
+* Write vertex shader program 
+* Write fragment shader program which uses facing ratio for shading: https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-normals
+* Write fragment shader program which uses point light for shading
+* Add camera movement
+* Add material library: diffuse, specular, glossy
+* Write textures
+* Small 3D scene with all elements.
 
 ### Results and Outcomes:
 
