@@ -10,3 +10,5 @@ https://www.youtube.com/watch?v=j3jwVfN8EcU&ab_channel=AnetaV
 
 Procedural shapes (Houdini):
 https://www.youtube.com/watch?v=afHVjiNeH7A&ab_channel=AdrienLambert
+
+https://lousodrome.net/blog/light/tag/furnace-test/
