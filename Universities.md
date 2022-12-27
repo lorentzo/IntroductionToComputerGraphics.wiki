@@ -25,6 +25,7 @@ Courses:
 * **Berkeley**, Computer Graphics and Imaging: https://cs184.eecs.berkeley.edu/sp22
 * **Princeton**, Computer graphics: https://www.cs.princeton.edu/courses/archive/spring22/cos426/materials
 * **Stanford**, Introduction to Computer Graphics and Imaging: http://web.stanford.edu/class/cs148/lectures.html, http://vision.stanford.edu/teaching/cs131_fall1516/schedule.html
+* TU Kaiserslautern: https://www.youtube.com/watch?v=7I8NRexCW2U&list=PL4TptkuzgxxUVZ-_DiO33kp4_rkoAy1BC&index=1&ab_channel=ChristophGarth
 * Utah, Introduction to Computer Graphics: https://graphics.cs.utah.edu/courses/cs4600/fall2022/
 * MIT, Computer Graphics: https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/lecture-notes/
 * KAIST, Computer Graphics: http://vclab.kaist.ac.kr/cs380/index.html
