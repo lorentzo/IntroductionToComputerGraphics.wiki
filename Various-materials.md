@@ -6,6 +6,8 @@ Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html#diffu
 
 PBR: https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf
 
+RT-RT: https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf
+
 ### 3D scene
 
 Photo-realism: https://www.youtube.com/watch?v=Z8AAX-ENWvQ&t=2s&ab_channel=Blender
