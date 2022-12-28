@@ -10,4 +10,4 @@
 
 * Projects: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Projects
 
-* 3D modeling: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Various-materials
+* Additional material: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Various-materials
