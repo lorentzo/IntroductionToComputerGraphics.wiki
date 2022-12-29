@@ -6,7 +6,13 @@ Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html#diffu
 
 PBR: https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf
 
+PBR: https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1
+
 RT-RT: https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf
+
+opengl: http://www.songho.ca/opengl/index.html
+
+RT-RT: https://developer.nvidia.com/blog/rtx-best-practices/
 
 ### 3D scene
 
