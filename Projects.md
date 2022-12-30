@@ -30,6 +30,11 @@ Tasks:
 7. Animated shape
 8. Small 3D scene with all elements.
 
+Learning material:
+1. https://raytracing.github.io/
+2. https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-overview
+3. https://www.pbr-book.org/3ed-2018/contents
+
 ### Write rasterization-based renderer (GPU)
 
 Any language (e.g., Python or C++). 
@@ -48,6 +53,12 @@ Tasks:
 * Add material library: diffuse, specular, glossy
 * Write textures
 * Small 3D scene with all elements.
+
+Learning material:
+1. https://learnopengl.com/
+2. https://www.youtube.com/watch?v=W3gAzLwfIP0&list=PLlrATfBNZ98foTJPJ_Ev03o2oq3-GGOS2&ab_channel=TheCherno
+3. https://open.gl/
+4. http://www.opengl-tutorial.org/
 
 ### Results and Outcomes:
 
