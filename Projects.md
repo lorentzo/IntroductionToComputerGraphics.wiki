@@ -34,6 +34,7 @@ Learning material:
 1. https://raytracing.github.io/
 2. https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-overview
 3. https://www.pbr-book.org/3ed-2018/contents
+3. https://rtarun9.github.io/blogs/deferred_shading/
 
 ### Write rasterization-based renderer (GPU)
 
