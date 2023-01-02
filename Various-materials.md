@@ -14,6 +14,16 @@ opengl: http://www.songho.ca/opengl/index.html
 
 RT-RT: https://developer.nvidia.com/blog/rtx-best-practices/
 
+rasterization: https://tayfunkayhan.wordpress.com/2018/12/16/rasterization-in-one-weekend-part-ii/
+
+rasterization: http://www.fragmentstorm.com/overview-of-the-graphics-pipeline
+
+rasterization: https://ciel1012.github.io/2019/03/25/rtr2/
+
+rasterization: https://learnopengl.com/Getting-started/Coordinate-Systems
+
+rasterization: https://antongerdelan.net/opengl/vertexbuffers.html
+
 ### 3D scene
 
 Photo-realism: https://www.youtube.com/watch?v=Z8AAX-ENWvQ&t=2s&ab_channel=Blender
