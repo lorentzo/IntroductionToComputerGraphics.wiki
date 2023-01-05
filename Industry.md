@@ -17,3 +17,5 @@ Intel
 Game Development.
 
 VFX.
+
+glTF: https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/figures/gltfOverview-2.0.0b.png
