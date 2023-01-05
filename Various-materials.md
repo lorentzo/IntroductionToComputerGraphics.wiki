@@ -24,6 +24,14 @@ rasterization: https://learnopengl.com/Getting-started/Coordinate-Systems
 
 rasterization: https://antongerdelan.net/opengl/vertexbuffers.html
 
+Volumetric rendering:
+* https://pages.mtu.edu/~scarn/teaching/GE4250/transmission_lecture.pdf
+* https://core.ac.uk/download/pdf/237085222.pdf
+* https://developer.download.nvidia.com/gameworks/events/GDC2016/Fast%20Flexible%20Physically-Based%20Volumetric%20Light%20Scattering%20-%20Notes.pdf
+* https://cglearn.eu/pub/advanced-computer-graphics/volumetric-rendering
+* https://wallisc.github.io/rendering/2020/05/02/Volumetric-Rendering-Part-2.html
+* https://bartwronski.files.wordpress.com/2014/08/bwronski_volumetric_fog_siggraph2014.pdf
+
 ### 3D scene
 
 Photo-realism: https://www.youtube.com/watch?v=Z8AAX-ENWvQ&t=2s&ab_channel=Blender
