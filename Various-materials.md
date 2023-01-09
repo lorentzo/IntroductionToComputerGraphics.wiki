@@ -1,28 +1,29 @@
 ### Rendering
 
-Raytracing: https://bheisler.github.io/post/writing-raytracer-in-rust-part-1/
+Raytracing: 
+* https://bheisler.github.io/post/writing-raytracer-in-rust-part-1/
+* https://raytracing.github.io/books/RayTracingInOneWeekend.html#diffusematerials/fixingshadowacne
 
-Raytracing: https://raytracing.github.io/books/RayTracingInOneWeekend.html#diffusematerials/fixingshadowacne
 
-PBR: https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf
+RT-RT: 
+* https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf
+* https://developer.nvidia.com/blog/rtx-best-practices/
 
-PBR: https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1
+opengl: 
+* http://www.songho.ca/opengl/index.html
 
-RT-RT: https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf
+rasterization: 
+* https://tayfunkayhan.wordpress.com/2018/12/16/rasterization-in-one-weekend-part-ii/
+* http://www.fragmentstorm.com/overview-of-the-graphics-pipeline
+* https://ciel1012.github.io/2019/03/25/rtr2/
+* https://learnopengl.com/Getting-started/Coordinate-Systems
+* https://antongerdelan.net/opengl/vertexbuffers.html
 
-opengl: http://www.songho.ca/opengl/index.html
 
-RT-RT: https://developer.nvidia.com/blog/rtx-best-practices/
-
-rasterization: https://tayfunkayhan.wordpress.com/2018/12/16/rasterization-in-one-weekend-part-ii/
-
-rasterization: http://www.fragmentstorm.com/overview-of-the-graphics-pipeline
-
-rasterization: https://ciel1012.github.io/2019/03/25/rtr2/
-
-rasterization: https://learnopengl.com/Getting-started/Coordinate-Systems
-
-rasterization: https://antongerdelan.net/opengl/vertexbuffers.html
+PBR:
+* https://cglearn.eu/pub/advanced-computer-graphics/physically-based-shading
+* https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf
+* https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1
 
 Volumetric rendering:
 * https://pages.mtu.edu/~scarn/teaching/GE4250/transmission_lecture.pdf
