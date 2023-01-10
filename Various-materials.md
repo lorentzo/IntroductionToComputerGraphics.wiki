@@ -3,6 +3,7 @@
 Raytracing: 
 * https://bheisler.github.io/post/writing-raytracer-in-rust-part-1/
 * https://raytracing.github.io/books/RayTracingInOneWeekend.html#diffusematerials/fixingshadowacne
+* https://developer.nvidia.com/blog/practical-tips-for-optimizing-ray-tracing/
 
 
 RT-RT: 
@@ -11,6 +12,8 @@ RT-RT:
 
 opengl: 
 * http://www.songho.ca/opengl/index.html
+* https://webglfundamentals.org/
+* Area lights: https://learnopengl.com/Guest-Articles/2022/Area-Lights
 
 rasterization: 
 * https://tayfunkayhan.wordpress.com/2018/12/16/rasterization-in-one-weekend-part-ii/
