@@ -1,3 +1,7 @@
+# OUTDATED!
+
+See: https://github.com/lorentzo/IntroductionToComputerGraphics/blob/main/README.md for project tasks.
+
 # Intro
 
 Student can choose:
