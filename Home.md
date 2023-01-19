@@ -6,7 +6,7 @@
 
 * Development: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Development
 
-* Syllabus: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Syllabus
+* Syllabus: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Syllabus-(Outdated)
 
 * Projects: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Projects-(outdated)
 
