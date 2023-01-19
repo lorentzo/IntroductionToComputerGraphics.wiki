@@ -1,3 +1,7 @@
+# Outdated!
+
+Use: https://github.com/lorentzo/IntroductionToComputerGraphics/blob/main/README.md
+
 ## 1 Introduction
 https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Motivation
 * What is Computer Graphics.
