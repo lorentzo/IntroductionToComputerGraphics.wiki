@@ -8,6 +8,6 @@
 
 * Syllabus: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Syllabus
 
-* Projects: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Projects
+* Projects: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Projects-(outdated)
 
 * Additional material: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Various-materials
