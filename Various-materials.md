@@ -37,6 +37,12 @@ Volumetric rendering:
 * https://wallisc.github.io/rendering/2020/05/02/Volumetric-Rendering-Part-2.html
 * https://bartwronski.files.wordpress.com/2014/08/bwronski_volumetric_fog_siggraph2014.pdf
 
+
+### Research:
+* http://fernandodegoes.org/
+* https://iquilezles.org/articles/distfunctions/
+* https://sites.cs.ucsb.edu/~lingqi/
+
 ### 3D scene
 
 Photo-realism: https://www.youtube.com/watch?v=Z8AAX-ENWvQ&t=2s&ab_channel=Blender
