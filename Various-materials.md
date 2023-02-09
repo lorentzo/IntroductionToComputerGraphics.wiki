@@ -45,6 +45,8 @@ Volumetric rendering:
 
 ### 3D scene
 
+Modeling: https://artisticrender.com/10-different-types-of-3d-modeling-techniques/
+
 Photo-realism: https://www.youtube.com/watch?v=Z8AAX-ENWvQ&t=2s&ab_channel=Blender
 
 Choose right basic shape: https://www.youtube.com/watch?v=DcyY4RAHcA4&ab_channel=CGCookie
