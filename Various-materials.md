@@ -31,6 +31,7 @@ PBR:
 * https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf
 * https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1
 * https://google.github.io/filament/Filament.md.html#about
+* https://materialx.org/
 
 Volumetric rendering:
 * https://pages.mtu.edu/~scarn/teaching/GE4250/transmission_lecture.pdf
