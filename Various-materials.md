@@ -1,3 +1,6 @@
+### General:
+* https://graphicscompendium.com/index.html
+
 ### Rendering
 
 Raytracing: 
