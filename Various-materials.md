@@ -47,6 +47,11 @@ Volumetric rendering:
 * https://iquilezles.org/articles/distfunctions/
 * https://sites.cs.ucsb.edu/~lingqi/
 
+### Animation
+
+* https://animation.rwth-aachen.de/course/6/
+* https://www.physicsbasedanimation.com/resources-courses/
+
 ### 3D scene
 
 Modeling: https://artisticrender.com/10-different-types-of-3d-modeling-techniques/
