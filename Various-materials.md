@@ -51,6 +51,11 @@ Volumetric rendering:
 
 * https://animation.rwth-aachen.de/course/6/
 * https://www.physicsbasedanimation.com/resources-courses/
+- https://www.physicsbasedanimation.com/collections/
+- https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation
+- https://kesen.realtimerendering.com/sca2022Papers.htm
+- https://computeranimation.org/
+- https://www.taichi-lang.org/
 
 ### 3D scene
 
