@@ -20,6 +20,7 @@ Universities:
 * Carnegie Mellon: http://graphics.cs.cmu.edu/?page_id=16
 * AAchen: https://www.graphics.rwth-aachen.de/courses/
 * Cornell: https://www.cs.cornell.edu/research/graphics
+* Freiburg: https://cg.informatik.uni-freiburg.de/
 
 Courses:
 * **Berkeley**, Computer Graphics and Imaging: https://cs184.eecs.berkeley.edu/sp22
