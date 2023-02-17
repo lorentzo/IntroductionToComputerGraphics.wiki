@@ -8,6 +8,9 @@ Raytracing:
 * https://raytracing.github.io/books/RayTracingInOneWeekend.html#diffusematerials/fixingshadowacne
 * https://developer.nvidia.com/blog/practical-tips-for-optimizing-ray-tracing/
 
+Photon mapping:
+* https://www.cs.princeton.edu/courses/archive/fall16/cos526/assignment1/ohad/writeup.html
+
 
 RT-RT: 
 * https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf
