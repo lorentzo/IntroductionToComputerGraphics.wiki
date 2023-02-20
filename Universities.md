@@ -21,6 +21,7 @@ Universities:
 * AAchen: https://www.graphics.rwth-aachen.de/courses/
 * Cornell: https://www.cs.cornell.edu/research/graphics
 * Freiburg: https://cg.informatik.uni-freiburg.de/
+* Ohio: https://cse.osu.edu/research/computer-graphics
 
 Courses:
 * **Berkeley**, Computer Graphics and Imaging: https://cs184.eecs.berkeley.edu/sp22
