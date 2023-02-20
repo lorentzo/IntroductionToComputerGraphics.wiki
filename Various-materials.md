@@ -3,6 +3,9 @@
 
 ### Rendering
 
+Light transport:
+* http://graphics.stanford.edu/papers/veach_thesis/
+
 Raytracing: 
 * https://bheisler.github.io/post/writing-raytracer-in-rust-part-1/
 * https://raytracing.github.io/books/RayTracingInOneWeekend.html#diffusematerials/fixingshadowacne
