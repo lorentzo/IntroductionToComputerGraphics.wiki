@@ -3,6 +3,10 @@
 
 ### Rendering
 
+Acceleration structures:
+* https://geidav.wordpress.com/2014/07/18/advanced-octrees-1-preliminaries-insertion-strategies-and-max-tree-depth/
+* https://bruop.github.io/frustum_culling/
+
 Light transport:
 * http://graphics.stanford.edu/papers/veach_thesis/
 
