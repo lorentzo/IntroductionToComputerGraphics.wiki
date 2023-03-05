@@ -5,6 +5,7 @@
 
 GI:
 * https://people.cs.kuleuven.be/~philip.dutre/GI/TotalCompendium.pdf
+* https://research.nvidia.com/sites/default/files/publications/GIVoxels-pg2011-authors.pdf
 
 Acceleration structures:
 * https://geidav.wordpress.com/2014/07/18/advanced-octrees-1-preliminaries-insertion-strategies-and-max-tree-depth/
