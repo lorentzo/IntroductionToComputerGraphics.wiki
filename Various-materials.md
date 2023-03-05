@@ -3,6 +3,9 @@
 
 ### Rendering
 
+GI:
+* https://people.cs.kuleuven.be/~philip.dutre/GI/TotalCompendium.pdf
+
 Acceleration structures:
 * https://geidav.wordpress.com/2014/07/18/advanced-octrees-1-preliminaries-insertion-strategies-and-max-tree-depth/
 * https://bruop.github.io/frustum_culling/
@@ -22,6 +25,7 @@ Photon mapping:
 RT-RT: 
 * https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf
 * https://developer.nvidia.com/blog/rtx-best-practices/
+* https://advances.realtimerendering.com/s2022/index.html#RTCPT
 
 opengl: 
 * http://www.songho.ca/opengl/index.html
