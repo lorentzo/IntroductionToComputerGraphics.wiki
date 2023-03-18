@@ -8,6 +8,7 @@ Universities:
 * Utah: https://graphics.cs.utah.edu/courses/
 * Stanford: https://graphics.stanford.edu/ (old pages!?)
 * Berkeley: http://graphics.berkeley.edu/
+* JENA: https://vis.uni-jena.de/?page_id=540
 * MIT: https://ocw.mit.edu/
 * ETH: https://cgl.ethz.ch/teaching/cg17/home.php
 * Dartmouth: http://vcl.cs.dartmouth.edu/classes
