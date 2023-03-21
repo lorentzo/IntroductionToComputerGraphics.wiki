@@ -3,6 +3,8 @@
 
 ### Rendering
 
+http://casual-effects.blogspot.com/
+
 GI:
 * https://people.cs.kuleuven.be/~philip.dutre/GI/TotalCompendium.pdf
 * https://research.nvidia.com/sites/default/files/publications/GIVoxels-pg2011-authors.pdf
